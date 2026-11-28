@@ -1,0 +1,26 @@
+# MCB Docs
+
+> Dokumentasi handover desain Class Microboy (aplikasi kelas video PUBG Mobile) ke developer. Berisi alur, aturan, pesan, dan data per fitur. Tampilan detail ada di Figma.
+
+## Pengenalan
+- [Gambaran umum](/mcb-docs/): apa itu MCB, latar belakang, role, fitur utama
+- [Role & akses](/mcb-docs/pengenalan/role): role, paket, siapa bisa apa
+- [Daftar fitur](/mcb-docs/pengenalan/fitur): semua fitur + status (ada, berubah, baru, belum didesain)
+- [Istilah](/mcb-docs/pengenalan/istilah): arti kelas, modul, materi, paket, dll
+
+## Fitur
+- [Login](/mcb-docs/auth/): portal customer /masuk (Google atau email+password, daftar, lupa password OTP) dan portal admin terpisah /admin/login (email+password saja), kondisi, pesan, data, keputusan terbuka
+- [Daftar](/mcb-docs/auth/daftar): daftar customer dengan nama, email, kata sandi (tanpa username) + verifikasi OTP email; Google tanpa OTP; aturan kode OTP, tabel otps
+
+## Fitur lain (draft)
+- Beli paket, Redeem voucher, Tonton video, Baca artikel, Riwayat transaksi, Profil
+
+## Panduan
+- [Cara pakai](/mcb-docs/panduan/cara-pakai): arti status, cara baca diagram
+
+## Catatan untuk AI
+- Sumber kebenaran logika: file .md di folder docs/
+- Diagram: file .drawio (XML) di docs/public/diagram/ (login-google.drawio, daftar-email.drawio)
+- Status Draft = belum boleh dikoding; Review = siap dicek; Final = siap dikoding
+- Login: portal customer dan admin terpisah. Customer: Google atau email+password. Admin: email+password saja, tanpa Google
+- Nama tabel dan field masih usulan sampai dicocokkan dengan database asli
