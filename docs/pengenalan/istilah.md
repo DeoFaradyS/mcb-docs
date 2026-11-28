@@ -16,7 +16,7 @@ Istilah yang dipakai di desain, dokumentasi, dan kode. Pakai nama yang sama supa
 
 | Istilah | Arti |
 |---|---|
-| **Paket** | Basic, Pro, atau Elite. Menentukan modul yang terbuka |
+| **Paket** | Tingkat langganan. Nama dan modul yang terbuka diatur admin |
 | **Langganan** | Paket yang sedang aktif milik member |
 | **Redeem kode** | Menukar kode voucher jadi akses paket atau diskon |
 | **Ganti paket** | Pindah ke paket lain. Naik paket memotong sisa masa paket lama |

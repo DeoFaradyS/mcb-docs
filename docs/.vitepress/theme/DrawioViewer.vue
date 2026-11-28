@@ -2,7 +2,7 @@
 import { onMounted, ref } from 'vue'
 import { withBase } from 'vitepress'
 
-const props = defineProps<{ src: string }>()
+const props = defineProps<{ src?: string }>()
 const box = ref<HTMLElement | null>(null)
 const failed = ref(false)
 const VIEWER = 'https://viewer.diagrams.net/js/viewer-static.min.js'
@@ -20,6 +20,7 @@ function loadViewer(): Promise<void> {
 }
 
 onMounted(async () => {
+  if (!props.src) return
   try {
     const xml = await (await fetch(withBase(props.src))).text()
     const div = document.createElement('div')
@@ -37,7 +38,8 @@ onMounted(async () => {
 </script>
 
 <template>
-  <div class="drawio-box">
+  <div v-if="!src" class="drawio-box drawio-empty">Activity diagram belum dibuat</div>
+  <div v-else class="drawio-box">
     <div ref="box" />
     <p v-if="failed" class="drawio-fallback">
       Diagram tidak bisa dimuat. <a :href="withBase(src)" download>Unduh file .drawio</a>

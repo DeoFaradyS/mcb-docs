@@ -1,47 +1,46 @@
 # Login admin <Badge type="warning" text="Review" />
 
-Admin masuk ke panel admin lewat halaman terpisah.
+<p class="lead">Admin masuk lewat portal terpisah dengan email dan kata sandi. Tanpa Google, daftar, atau lupa kata sandi. Akun admin dibuat langsung oleh dev.</p>
 
-<div class="meta">
-  <span><b>Role</b>Admin</span>
-  <span><b>Layar</b>Login admin (<code>/admin/login</code>)</span>
-  <span><b>Desain</b><a href="https://www.figma.com" target="_blank">Figma ↗</a></span>
+<FeatureMeta :role="['Admin']" ds="Preline" figma="https://www.figma.com" />
+
+## User Interface
+
+<figure class="screen">
+  <img src="/screens/admin.png" alt="Login admin: email, kata sandi, tombol Masuk" />
+  <figcaption><b>Login admin</b> · mcb-admin, halaman Login</figcaption>
+</figure>
+
+## Activity diagram
+
+<DrawioViewer src="/diagram/login-admin.drawio" />
+
+## State
+
+<div class="states">
+  <StateCard name="Default" when="Halaman dibuka" img="/screens/admin.png" />
+  <StateCard name="Salah" when="Email / kata sandi salah" img="/screens/admin-salah.png" />
 </div>
 
-## Diagram
+## Halaman & redirect
 
-::: info Belum ada diagram
-:::
+| Kondisi | Hasil |
+|---|---|
+| Belum masuk, buka halaman admin | Ke Login admin |
+| Keluar | Ke Login admin |
 
-## Kondisi → Hasil
+## Edge case
 
-| Kondisi | Hasil | Pesan |
-|---|---|---|
-| Email atau password salah | Tetap di login admin | `Email atau password salah` |
-| Bukan akun admin | Tetap di login admin | `Email atau password salah` |
-| Admin nonaktif | Tetap di login admin | `Akun dinonaktifkan` |
-| Sukses | Dashboard admin | — |
+| Kasus | Penanganan |
+|---|---|
+| Akun customer coba masuk | Pesan sama dengan kata sandi salah |
+| Sudah masuk admin | Situs customer tetap belum masuk |
 
-::: danger Pesan untuk akun bukan admin sama dengan password salah
-Supaya halaman ini tidak membocorkan siapa yang admin.
-:::
+## Keputusan terbuka
 
-## Data
+- [ ] Batas salah kata sandi (usulan: 5x → tunggu 15 menit)
+- [ ] Alamat admin: `/admin/login` atau subdomain `admin.`
 
-| Tabel | Aksi | Kapan |
-|---|---|---|
-| `users` | Baca | Cek email, password, role, status |
-| `sessions` | Tulis | Login sukses |
-
-::: details Catatan
-- Tanpa daftar, tanpa Google
-- Lupa password lewat admin lain (reset manual)
-:::
-
-::: details Checklist handover
-- [ ] Diagram
-- [x] Kondisi → Hasil
-- [ ] Link Figma
-- [ ] Meeting handover
-- [ ] Design QA
+::: info Ditunda
+**Super admin** (tambah / nonaktifkan admin, reset kata sandi) belum dibuat. Untuk sementara akun admin dibuat dan di-reset oleh dev.
 :::

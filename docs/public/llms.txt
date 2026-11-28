@@ -1,26 +1,38 @@
 # MCB Docs
 
-> Dokumentasi handover desain Class Microboy (aplikasi kelas video PUBG Mobile) ke developer. Berisi alur, aturan, pesan, dan data per fitur. Tampilan detail ada di Figma.
+> Dokumentasi handover desain Class Microboy (aplikasi kelas video PUBG Mobile) ke developer. Berisi gambar UI, activity diagram, state, redirect, dan edge case per fitur. Desain ada di FigCraft (mcb-new, mcb-admin).
 
-## Pengenalan
-- [Gambaran umum](/mcb-docs/): apa itu MCB, latar belakang, role, fitur utama
-- [Role & akses](/mcb-docs/pengenalan/role): role, paket, siapa bisa apa
-- [Daftar fitur](/mcb-docs/pengenalan/fitur): semua fitur + status (ada, berubah, baru, belum didesain)
-- [Istilah](/mcb-docs/pengenalan/istilah): arti kelas, modul, materi, paket, dll
+## Umum
+- [Ringkasan](/mcb-docs/): apa itu MCB, latar belakang, role, sumber kebenaran (mcb-new = MCB untuk customer, mcb-admin = Preline untuk admin)
+- [Hak akses](/mcb-docs/hak-akses): tabel siapa bisa memakai fitur apa (Guest, Member, Langganan, Admin)
+- [Pembaruan](/mcb-docs/pembaruan): catatan perubahan per tanggal
 
-## Fitur
-- [Login](/mcb-docs/auth/): portal customer /masuk (Google atau email+password, daftar, lupa password OTP) dan portal admin terpisah /admin/login (email+password saja), kondisi, pesan, data, keputusan terbuka
-- [Daftar](/mcb-docs/auth/daftar): daftar customer dengan nama, email, kata sandi (tanpa username) + verifikasi OTP email; Google tanpa OTP; aturan kode OTP, tabel otps
+## Halaman fitur (folder customer/ dan admin/)
 
-## Fitur lain (draft)
-- Beli paket, Redeem voucher, Tonton video, Baca artikel, Riwayat transaksi, Profil
+Semua halaman fitur memakai struktur sama: User Interface, Activity diagram, State, Halaman & redirect, Edge case, Keputusan terbuka.
+
+- [Masuk & daftar](/mcb-docs/customer/masuk): customer hanya Google, satu tombol masuk dan daftar
+- [Masuk admin](/mcb-docs/admin/masuk): portal admin terpisah, email + kata sandi, belum ada super admin
+- [Kelas (admin)](/mcb-docs/admin/kelas): USULAN. Kategori → Kelas → Materi; materi = video dan/atau teks + lampiran opsional; progres 90% video atau Tandai selesai
+- [Profil](/mcb-docs/customer/profil): ubah foto, nama, nama tampilan, WhatsApp
+- [Katalog kelas](/mcb-docs/customer/katalog-kelas): cari, filter paket, urutkan
+- [Detail modul](/mcb-docs/customer/detail-modul): materi, preview gratis, materi terkunci sesuai paket
+- [Kelas saya](/mcb-docs/customer/kelas-saya): progres belajar, lanjutkan materi
+- [Paket & langganan](/mcb-docs/customer/paket): status, ganti paket, berhenti, pembayaran; nama paket diatur client
+- [Tukar kode](/mcb-docs/customer/tukar-kode): kode akses paket atau diskon
+- [Produk](/mcb-docs/customer/produk): katalog dan detail produk fisik
+- [Keranjang](/mcb-docs/customer/keranjang)
+- [Pembayaran](/mcb-docs/customer/pembayaran): alamat, kurir, pembayaran, promo; total dari server
+- [Pesanan](/mcb-docs/customer/pesanan): riwayat, detail, tracking
+- [Beranda](/mcb-docs/customer/beranda)
+- [Artikel](/mcb-docs/customer/artikel)
 
 ## Panduan
 - [Cara pakai](/mcb-docs/panduan/cara-pakai): arti status, cara baca diagram
 
 ## Catatan untuk AI
 - Sumber kebenaran logika: file .md di folder docs/
-- Diagram: file .drawio (XML) di docs/public/diagram/ (login-google.drawio, daftar-email.drawio)
-- Status Draft = belum boleh dikoding; Review = siap dicek; Final = siap dikoding
-- Login: portal customer dan admin terpisah. Customer: Google atau email+password. Admin: email+password saja, tanpa Google
+- Diagram: file .drawio (XML) di docs/public/diagram/ (masuk-google.drawio, login-admin.drawio, kelas-admin.drawio)
+- Status Usulan = desain baru dari designer, minta masukan dev sebelum dikoding; Draft = belum boleh dikoding; Review = siap dicek; Final = siap dikoding
+- Login: customer hanya Google (tanpa email + kata sandi). Admin: email + kata sandi di portal terpisah
 - Nama tabel dan field masih usulan sampai dicocokkan dengan database asli

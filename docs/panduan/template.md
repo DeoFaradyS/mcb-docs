@@ -1,42 +1,46 @@
-# Template halaman
+# Templat halaman
 
 Salin isi di bawah untuk fitur baru. Setelah itu tambahkan halamannya di `sidebar` pada `docs/.vitepress/config.mts`.
 
 ````md
 # Nama fitur <Badge type="info" text="Draft" />
 
-Satu kalimat tentang fitur ini.
+<p class="lead">Satu sampai dua kalimat tentang fitur ini.</p>
 
-<FeatureMeta :role="['Guest', 'Member']" figma="LINK_FIGMA" />
+<FeatureMeta :role="['Guest', 'Member']" ds="MCB" figma="LINK_FIGMA" />
+
+## User Interface
+
+<StateGrid>
+  <StateCard name="Nama layar" when="mcb-new · Nama halaman" img="/screens/nama-layar.png" />
+</StateGrid>
 
 ## Activity diagram
 
 <DrawioViewer src="/diagram/nama-file.drawio" />
 
-## Kondisi → Hasil
+## State
 
-| Kondisi | Hasil | Pesan |
-|---|---|---|
-| ... | ... | `...` |
-| Sukses | ... | — |
+<StateGrid>
+  <StateCard name="Default" when="Kapan muncul" img="/screens/nama-state.png" />
+  <StateCard name="Error" when="Kapan muncul" />
+</StateGrid>
 
-## Data
+## Halaman & redirect
 
-| Tabel | Aksi | Kapan |
-|---|---|---|
-| `nama_tabel` | Baca / Tulis | ... |
+| Kondisi | Hasil |
+|---|---|
+| ... | ... |
 
-::: details Catatan
-- Edge case
-:::
+## Edge case
 
-::: details Checklist handover
-- [ ] Diagram
-- [ ] Kondisi → Hasil
-- [ ] Link Figma
-- [ ] Meeting handover
-- [ ] Design QA
-:::
+| Kasus | Penanganan |
+|---|---|
+| ... | ... |
+
+## Keputusan terbuka
+
+- [ ] ...
 ````
 
-File diagram disimpan di `docs/public/diagram/`.
+State tanpa `img` tampil sebagai kotak *Belum didesain*. `<DrawioViewer />` tanpa `src` tampil sebagai *Activity diagram belum dibuat*. Gambar layar disimpan di `docs/public/screens/`, file diagram di `docs/public/diagram/`.

@@ -5,6 +5,9 @@ import Status from './Status.vue'
 import Eyebrow from './Eyebrow.vue'
 import Icon from './Icon.vue'
 import FeatureMeta from './FeatureMeta.vue'
+import StateCard from './StateCard.vue'
+import StateGrid from './StateGrid.vue'
+import Screen from './Screen.vue'
 import './custom.css'
 
 export default {
@@ -19,5 +22,8 @@ export default {
     app.component('Status', Status)
     app.component('Icon', Icon)
     app.component('FeatureMeta', FeatureMeta)
+    app.component('StateCard', StateCard)
+    app.component('StateGrid', StateGrid)
+    app.component('Screen', Screen)
   }
 }

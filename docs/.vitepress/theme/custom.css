@@ -288,3 +288,77 @@
   margin-left: 10px;
   transform: none;
 }
+
+/* Galeri state */
+.states {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px 16px;
+  margin: 20px 0;
+}
+.vp-doc .state { margin: 0; }
+.state img, .state__empty {
+  display: block; width: 100%; aspect-ratio: 16 / 10;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 10px;
+  object-fit: cover; object-position: center;
+}
+.state__empty {
+  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px;
+  border-style: dashed;
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-3);
+  font-size: 13px;
+}
+.state figcaption { margin-top: 8px; font-size: 14px; line-height: 1.5; }
+.state figcaption b { display: block; color: var(--vp-c-text-1); font-weight: 600; }
+.state figcaption span { color: var(--vp-c-text-2); }
+@media (max-width: 640px) { .states { grid-template-columns: 1fr; } }
+.vp-doc a.fmeta__link { text-decoration: none; color: var(--vp-c-text-1); }
+.vp-doc a.fmeta__link:hover { color: var(--vp-c-brand-1); }
+
+/* Zoom ke area tengah layar di thumbnail state */
+.state > a {
+  display: block; overflow: hidden;
+  border: 1px solid var(--vp-c-divider); border-radius: 10px;
+}
+.state > a img { border: 0; border-radius: 0; object-position: top; transition: transform .2s; }
+/* Layar 1440x900 dengan kartu kecil di tengah: zoom ke tengah */
+.state--zoom > a img { object-position: center; transform: scale(1.8); }
+.state--zoom > a:hover img { transform: scale(1.85); }
+
+/* Screen: gambar tinggi dibatasi, bisa di-scroll */
+.screen__frame {
+  display: block; max-height: 720px; overflow-y: auto;
+  border: 1px solid var(--vp-c-divider); border-radius: 12px;
+}
+.screen__frame img { border: 0 !important; border-radius: 0 !important; }
+.drawio-empty {
+  display: flex; align-items: center; justify-content: center;
+  min-height: 96px; border-style: dashed;
+  color: var(--vp-c-text-3); font-size: 14px; background: var(--vp-c-bg-soft);
+}
+
+/* Panah di pagination Sebelumnya / Berikutnya */
+.VPDocFooter .pager-link { position: relative; transition: border-color .2s, background .2s; }
+.VPDocFooter .pager-link:hover { background: var(--vp-c-bg-soft); }
+.VPDocFooter .pager-link .title { display: inline-flex; align-items: center; gap: 6px; }
+.VPDocFooter .pager-link .title::before,
+.VPDocFooter .pager-link .title::after {
+  content: ''; width: 16px; height: 16px; background: currentColor;
+  -webkit-mask: var(--pager-arrow) center / contain no-repeat; mask: var(--pager-arrow) center / contain no-repeat;
+  transition: transform .2s;
+}
+.VPDocFooter .pager-link.prev .title::after,
+.VPDocFooter .pager-link.next .title::before { display: none; }
+.VPDocFooter .pager-link.prev { --pager-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m12 19-7-7 7-7'/%3E%3Cpath d='M19 12H5'/%3E%3C/svg%3E"); }
+.VPDocFooter .pager-link.next { --pager-arrow: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 12h14'/%3E%3Cpath d='m12 5 7 7-7 7'/%3E%3C/svg%3E"); }
+.VPDocFooter .pager-link.prev:hover .title::before { transform: translateX(-3px); }
+.VPDocFooter .pager-link.next:hover .title::after { transform: translateX(3px); }
+
+/* Pembaruan: poin berisi judul + kalimat ringkas */
+.vp-doc .upd li { margin: 0 0 14px; color: var(--vp-c-text-2); line-height: 1.7; }
+.vp-doc .upd li strong, .vp-doc .upd li strong a { color: var(--vp-c-text-1); font-weight: 600; }
+.vp-doc .upd li strong a { text-decoration: none; }
+.vp-doc .upd li strong a:hover { color: var(--vp-c-brand-1); text-decoration: underline; }
+.vp-doc .upd li .VPBadge { margin-left: 4px; }

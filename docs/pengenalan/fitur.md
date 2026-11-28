@@ -13,9 +13,7 @@ Semua fitur MCB per modul. Status menunjukkan posisinya dibanding aplikasi yang 
 
 | Fitur | Status |
 |---|---|
-| Masuk / daftar dengan Google | <Status type="baru" /> |
-| Masuk / daftar dengan email | <Status type="ada" /> |
-| Lupa password (OTP email) | <Status type="berubah" /> |
+| Masuk & daftar dengan Google (tanpa email + kata sandi) | <Status type="berubah" /> |
 | Login admin (portal terpisah) | <Status type="ada" /> |
 | Profil: foto, nama, nama tampilan, email, WhatsApp | <Status type="berubah" /> |
 | Keluar | <Status type="ada" /> |
@@ -34,7 +32,7 @@ Semua fitur MCB per modul. Status menunjukkan posisinya dibanding aplikasi yang 
 
 | Fitur | Status |
 |---|---|
-| Pilih & beli paket Basic / Pro / Elite | <Status type="berubah" /> |
+| Pilih & beli paket | <Status type="berubah" /> |
 | Perpanjangan otomatis | <Status type="baru" /> |
 | Ganti paket (potongan sisa masa) | <Status type="baru" /> |
 | Berhenti langganan | <Status type="baru" /> |
@@ -67,7 +65,7 @@ Semua fitur MCB per modul. Status menunjukkan posisinya dibanding aplikasi yang 
 |---|---|
 | Dashboard pendapatan | <Status type="ada" /> |
 | Kelola modul, video, author, artikel · *tambah tipe bacaan & preview gratis* | <Status type="ada" text="Ada · perlu tambah" /> |
-| Kelola paket · *ubah ke Basic / Pro / Elite* | <Status type="ada" text="Ada · perlu ubah" /> |
+| Kelola paket · *nama & akses modul diatur client* | <Status type="ada" text="Ada · perlu ubah" /> |
 | Kelola member, voucher, transaksi · *voucher tipe diskon* | <Status type="ada" text="Ada · perlu tambah" /> |
 | Kelola produk, stok, varian | <Status type="belum" /> |
 | Kelola pesanan + input resi | <Status type="belum" /> |

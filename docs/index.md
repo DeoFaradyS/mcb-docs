@@ -1,5 +1,5 @@
 ---
-title: Gambaran umum
+title: Ringkasan
 ---
 
 # Apa itu Class Microboy?
@@ -8,33 +8,33 @@ title: Gambaran umum
 
 <div class="stats">
   <div class="stat"><b>4</b><span>Role</span></div>
-  <div class="stat"><b>6</b><span>Modul fitur</span></div>
-  <div class="stat"><b>13</b><span>Fitur baru</span></div>
-  <div class="stat"><b>6</b><span>Belum didesain</span></div>
+  <div class="stat"><b>5</b><span>Modul</span></div>
+  <div class="stat"><b>14</b><span>Halaman fitur</span></div>
+  <div class="stat"><b>2</b><span>Design system</span></div>
 </div>
 
 ## Mulai dari sini
 
 <div class="cards">
-  <a class="card" href="/mcb-docs/pengenalan/role">
+  <a class="card" href="/mcb-docs/hak-akses">
     <span class="card__icon"><Icon name="users" :size="20" /></span>
-    <span class="card__title">Role & akses</span>
-    <span class="card__desc">Siapa saja penggunanya dan apa yang boleh dilakukan tiap role.</span>
+    <span class="card__title">Hak akses</span>
+    <span class="card__desc">Siapa bisa memakai fitur apa.</span>
   </a>
-  <a class="card" href="/mcb-docs/pengenalan/fitur">
-    <span class="card__icon"><Icon name="puzzle" :size="20" /></span>
-    <span class="card__title">Daftar fitur</span>
-    <span class="card__desc">Semua fitur per modul, lengkap dengan statusnya.</span>
-  </a>
-  <a class="card" href="/mcb-docs/pengenalan/istilah">
-    <span class="card__icon"><Icon name="book" :size="20" /></span>
-    <span class="card__title">Istilah</span>
-    <span class="card__desc">Arti kelas, modul, materi, paket, dan istilah lain.</span>
-  </a>
-  <a class="card" href="/mcb-docs/auth/">
+  <a class="card" href="/mcb-docs/customer/masuk">
     <span class="card__icon"><Icon name="lock" :size="20" /></span>
-    <span class="card__title">Login</span>
-    <span class="card__desc">Portal customer (Google atau email) dan portal admin (email).</span>
+    <span class="card__title">Masuk & daftar</span>
+    <span class="card__desc">Customer pakai Google, admin pakai email di portal terpisah.</span>
+  </a>
+  <a class="card" href="/mcb-docs/customer/paket">
+    <span class="card__icon"><Icon name="package" :size="20" /></span>
+    <span class="card__title">Paket & langganan</span>
+    <span class="card__desc">Status, ganti paket, bayar, dan berhenti langganan.</span>
+  </a>
+  <a class="card" href="/mcb-docs/pembaruan">
+    <span class="card__icon"><Icon name="news" :size="20" /></span>
+    <span class="card__title">Pembaruan</span>
+    <span class="card__desc">Catatan apa saja yang berubah di dokumentasi.</span>
   </a>
 </div>
 
@@ -44,7 +44,7 @@ Aplikasi kelas **sudah berjalan**. Proyek ini berisi dua pekerjaan:
 
 | Pekerjaan | Isi |
 |---|---|
-| **Redesign kelas** <Status type="berubah" /> | Tampilan baru, paket Basic / Pro / Elite, progress belajar, ganti dan berhenti langganan |
+| **Redesign kelas** <Status type="berubah" /> | Tampilan baru, paket bertingkat, progress belajar, ganti dan berhenti langganan |
 | **Ecommerce** <Status type="baru" /> | Katalog produk, keranjang, checkout, pesanan, pelacakan pengiriman |
 
 ::: tip Transaksi dipisah
@@ -56,7 +56,7 @@ Langganan kelas dan pembelian produk fisik adalah dua transaksi berbeda. Satu ke
 | Role | Bisa apa |
 |---|---|
 | **Guest** | Lihat beranda, katalog kelas dan produk, artikel, preview gratis |
-| **Member** | Belanja produk, beli paket, redeem kode, ubah profil |
+| **Member** | Belanja produk, beli paket, tukar kode, ubah profil |
 | **Member berlangganan** | Semua akses Member + tonton materi sesuai paket |
 | **Admin** | Kelola konten, paket, member, voucher, produk, dan pesanan |
 
@@ -64,12 +64,13 @@ Langganan kelas dan pembelian produk fisik adalah dua transaksi berbeda. Satu ke
 
 | Hal | Tempat |
 |---|---|
-| Tampilan, state layar, komponen | Figma (hasil export FigCraft) |
-| Alur, aturan, pesan, data | Dokumentasi ini |
+| Desain customer (landing + akun) | FigCraft `mcb-new` · design system **MCB** (gelap, aksen kuning) |
+| Desain admin | FigCraft `mcb-admin` · design system **Preline** (terang, aksen biru) |
+| Alur, state, redirect, edge case | Dokumentasi ini |
 | Keputusan & tugas | Notulen dan board PM |
 
 ::: warning Keputusan terbaru
-Portal customer dan admin **terpisah**. Customer masuk dengan Google atau email, admin hanya email. Detail ada di [Login](/auth/).
+Customer masuk dan daftar **hanya dengan Google**. Admin masuk lewat portal terpisah dengan email + kata sandi. Detail di [Masuk & daftar](/customer/masuk) dan [Masuk admin](/admin/masuk).
 :::
 
 ## Arti status

@@ -8,42 +8,53 @@ export default defineConfig({
   base: '/mcb-docs/',
   cleanUrls: true,
   lastUpdated: true,
+  // File lama yang sudah diganti, tidak ikut dipublikasikan
+  srcExclude: [
+    'auth/**', 'paket.md', 'voucher.md', 'video.md', 'artikel.md', 'transaksi.md', 'profil.md', 'changelog.md',
+    'pengenalan/**',
+    'akun/**', 'kelas/**', 'langganan/**', 'toko/**', 'konten/**'
+  ],
 
   themeConfig: {
     nav: [
-      { text: 'Pengenalan', link: '/' },
-      { text: 'Fitur', link: '/auth/' },
-      { text: 'Panduan', link: '/panduan/cara-pakai' },
+      { text: 'Customer', link: '/customer/masuk' },
+      { text: 'Admin', link: '/admin/masuk' },
+      { text: 'Pembaruan', link: '/pembaruan' },
       { text: 'Figma', link: 'https://www.figma.com' }
     ],
 
     sidebar: [
       {
-        text: 'Pengenalan',
+        text: 'Proyek',
         items: [
-          { text: 'Gambaran umum', link: '/' },
-          { text: 'Role & akses', link: '/pengenalan/role' },
-          { text: 'Daftar fitur', link: '/pengenalan/fitur' },
-          { text: 'Istilah', link: '/pengenalan/istilah' }
+          { text: 'Ringkasan', link: '/' },
+          { text: 'Hak akses', link: '/hak-akses' },
+          { text: 'Pembaruan', link: '/pembaruan' }
         ]
       },
       {
-        text: 'Fitur',
+        text: 'Customer',
         items: [
-          { text: 'Login', link: '/auth/' },
-          { text: 'Daftar', link: '/auth/daftar' }
+          { text: 'Masuk & daftar', link: '/customer/masuk' },
+          { text: 'Beranda', link: '/customer/beranda' },
+          { text: 'Katalog kelas', link: '/customer/katalog-kelas' },
+          { text: 'Detail modul', link: '/customer/detail-modul' },
+          { text: 'Kelas saya', link: '/customer/kelas-saya' },
+          { text: 'Paket & langganan', link: '/customer/paket' },
+          { text: 'Tukar kode', link: '/customer/tukar-kode' },
+          { text: 'Produk', link: '/customer/produk' },
+          { text: 'Keranjang', link: '/customer/keranjang' },
+          { text: 'Pembayaran', link: '/customer/pembayaran' },
+          { text: 'Pesanan', link: '/customer/pesanan' },
+          { text: 'Artikel', link: '/customer/artikel' },
+          { text: 'Profil', link: '/customer/profil' }
         ]
       },
       {
-        text: 'Fitur lain',
-        collapsed: true,
+        text: 'Admin',
         items: [
-          { text: 'Beli paket', link: '/paket' },
-          { text: 'Redeem voucher', link: '/voucher' },
-          { text: 'Tonton video', link: '/video' },
-          { text: 'Baca artikel', link: '/artikel' },
-          { text: 'Riwayat transaksi', link: '/transaksi' },
-          { text: 'Profil', link: '/profil' }
+          { text: 'Masuk', link: '/admin/masuk' },
+          { text: 'Kelas', link: '/admin/kelas' }
         ]
       },
       {
@@ -51,8 +62,8 @@ export default defineConfig({
         collapsed: true,
         items: [
           { text: 'Cara pakai', link: '/panduan/cara-pakai' },
-          { text: 'Template halaman', link: '/panduan/template' },
-          { text: 'Checklist handover', link: '/panduan/checklist' }
+          { text: 'Templat halaman', link: '/panduan/template' },
+          { text: 'Daftar periksa', link: '/panduan/checklist' }
         ]
       }
     ],

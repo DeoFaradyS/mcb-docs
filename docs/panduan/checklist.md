@@ -1,4 +1,4 @@
-# Checklist handover
+# Daftar periksa
 
 Dipakai untuk tiap fitur sebelum status diubah ke <Badge type="tip" text="Final" />.
 
