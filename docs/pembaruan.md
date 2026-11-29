@@ -6,6 +6,8 @@
 
 <div class="upd">
 
+- **[Produk (admin)](/admin/produk)** <Badge type="tip" text="Baru" />  
+  Usulan daftar, detail, dan form produk dengan variasi.
 - **[Kelas (admin)](/admin/kelas)** <Badge type="tip" text="Baru" />  
   Usulan struktur Kategori → Kelas → Materi.
 - **[12 halaman customer](/customer/beranda)** <Badge type="tip" text="Baru" />  
