@@ -40,7 +40,7 @@ Impor dari Shopee, aksi massal (checkbox) di daftar, harga coret, dan SKU otomat
 
 ## Activity diagram
 
-<DrawioViewer />
+<DrawioViewer src="/diagram/produk-admin.drawio" />
 
 ## State
 

@@ -29,16 +29,16 @@ RajaOngkir (Komerce) **Delivery Order API**: buat order, request pickup, cetak l
 ## User Interface
 
 <StateGrid>
-  <StateCard name="Daftar pesanan" when="mcb-admin · Produk (usulan)" img="/screens/admin-pesanan.png" />
-  <StateCard name="Detail: perlu dikemas" when="mcb-admin · Produk (usulan)" img="/screens/admin-pesanan-detail.png" />
-  <StateCard name="Atur pengiriman (modal)" when="mcb-admin · Produk (usulan)" img="/screens/admin-pesanan-atur-kirim.png" />
-  <StateCard name="Detail: menunggu pickup" when="mcb-admin · Produk (usulan)" img="/screens/admin-pesanan-detail-pickup.png" />
-  <StateCard name="Label pengiriman A6" when="mcb-admin · Produk (usulan)" img="/screens/admin-pesanan-label.png" />
+  <StateCard name="Daftar pesanan" when="mcb-admin · Pesanan (usulan)" img="/screens/admin-pesanan.png" />
+  <StateCard name="Detail: perlu dikemas" when="mcb-admin · Pesanan (usulan)" img="/screens/admin-pesanan-detail.png" />
+  <StateCard name="Atur pengiriman (modal)" when="mcb-admin · Pesanan (usulan)" img="/screens/admin-pesanan-atur-kirim.png" />
+  <StateCard name="Detail: menunggu pickup" when="mcb-admin · Pesanan (usulan)" img="/screens/admin-pesanan-detail-pickup.png" />
+  <StateCard name="Label pengiriman A6" when="mcb-admin · Pesanan (usulan)" img="/screens/admin-pesanan-label.png" />
 </StateGrid>
 
 ## Activity diagram
 
-<DrawioViewer />
+<DrawioViewer src="/diagram/pesanan-admin.drawio" />
 
 ## State
 
