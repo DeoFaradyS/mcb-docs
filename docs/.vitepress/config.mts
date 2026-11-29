@@ -55,7 +55,8 @@ export default defineConfig({
         items: [
           { text: 'Masuk', link: '/admin/masuk' },
           { text: 'Kelas', link: '/admin/kelas' },
-          { text: 'Produk', link: '/admin/produk' }
+          { text: 'Produk', link: '/admin/produk' },
+          { text: 'Pesanan', link: '/admin/pesanan' }
         ]
       },
       {

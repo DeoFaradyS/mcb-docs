@@ -8,6 +8,8 @@
 
 - **[Produk (admin)](/admin/produk)** <Badge type="tip" text="Baru" />  
   Usulan daftar, detail, dan form produk dengan variasi.
+- **[Pesanan (admin)](/admin/pesanan)** <Badge type="tip" text="Baru" />  
+  Alur seperti Shopee, resi otomatis dan cetak label.
 - **[Kelas (admin)](/admin/kelas)** <Badge type="tip" text="Baru" />  
   Usulan struktur Kategori → Kelas → Materi.
 - **[12 halaman customer](/customer/beranda)** <Badge type="tip" text="Baru" />  
