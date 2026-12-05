@@ -54,9 +54,16 @@ export default defineConfig({
         text: 'Admin',
         items: [
           { text: 'Masuk', link: '/admin/masuk' },
-          { text: 'Kelas', link: '/admin/kelas' },
+          { text: 'Kelas', link: '/admin/kelas' }
+        ]
+      },
+      {
+        text: 'Toko',
+        items: [
           { text: 'Produk', link: '/admin/produk' },
-          { text: 'Pesanan', link: '/admin/pesanan' }
+          { text: 'Pesanan', link: '/admin/pesanan' },
+          { text: 'Kategori produk', link: '/admin/kategori-produk' },
+          { text: 'Pengaturan toko', link: '/admin/pengaturan-toko' }
         ]
       },
       {

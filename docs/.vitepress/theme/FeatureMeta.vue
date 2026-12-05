@@ -1,10 +1,12 @@
 <script setup lang="ts">
-import { Users, AppWindow, Figma, ArrowRight, ExternalLink, Palette } from 'lucide-vue-next'
+import { Users, AppWindow, Figma, ArrowRight, ExternalLink, Palette, Download } from 'lucide-vue-next'
+import { withBase } from 'vitepress'
 
 defineProps<{
   role?: string[]
   ui?: string[]
   figma?: string
+  file?: string
   ds?: string
   flow?: boolean
 }>()
@@ -38,6 +40,14 @@ defineProps<{
       <div class="fmeta__value">
         <a class="fmeta__btn" :href="figma" target="_blank" rel="noopener">
           Buka di Figma <ExternalLink :size="13" :stroke-width="2" />
+        </a>
+      </div>
+    </div>
+    <div v-if="file" class="fmeta__item">
+      <div class="fmeta__label"><Figma :size="14" :stroke-width="2" /> Desain</div>
+      <div class="fmeta__value">
+        <a class="fmeta__btn" :href="withBase(file)" download>
+          Unduh file FigCraft <Download :size="13" :stroke-width="2" />
         </a>
       </div>
     </div>

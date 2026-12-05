@@ -16,6 +16,8 @@ Semua halaman fitur memakai struktur sama: User Interface, Activity diagram, Sta
 - [Kelas (admin)](/mcb-docs/admin/kelas): USULAN. Kategori → Kelas → Materi; materi = video dan/atau teks + lampiran opsional; progres 90% video atau Tandai selesai
 - [Produk (admin)](/mcb-docs/admin/produk): USULAN. Produk → variasi (maks 2 jenis: Warna, Ukuran, Isi, Model, Bahan, custom) → kombinasi (maks 50) dengan harga, stok, SKU opsional, aktif; berat wajib untuk ongkir RajaOngkir
 - [Pesanan (admin)](/mcb-docs/admin/pesanan): USULAN. Alur Shopee: Perlu dikemas → Atur pengiriman (pickup/drop-off) → resi otomatis via RajaOngkir/Komerce Delivery Order API → cetak label A6 → status Dikirim/Selesai via webhook
+- [Kategori produk (admin)](/mcb-docs/admin/kategori-produk): DRAFT. Kategori produk toko: nama, status, urutan; dipakai di form produk dan filter katalog
+- [Pengaturan toko (admin)](/mcb-docs/admin/pengaturan-toko): DRAFT. Info toko, alamat asal kirim, kurir aktif, batas waktu bayar
 - [Profil](/mcb-docs/customer/profil): ubah foto, nama, nama tampilan, WhatsApp
 - [Katalog kelas](/mcb-docs/customer/katalog-kelas): cari, filter paket, urutkan
 - [Detail modul](/mcb-docs/customer/detail-modul): materi, preview gratis, materi terkunci sesuai paket
