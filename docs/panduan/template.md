@@ -3,11 +3,11 @@
 Salin isi di bawah untuk fitur baru. Setelah itu tambahkan halamannya di `sidebar` pada `docs/.vitepress/config.mts`.
 
 ````md
-# Nama fitur <Badge type="info" text="Draft" />
-
-<p class="lead">Satu sampai dua kalimat tentang fitur ini.</p>
+# Nama fitur
 
 <FeatureMeta :role="['Guest', 'Member']" ds="MCB" figma="LINK_FIGMA" />
+
+<p class="lead">Satu sampai dua kalimat tentang fitur ini.</p>
 
 ## User Interface
 
@@ -43,4 +43,4 @@ Salin isi di bawah untuk fitur baru. Setelah itu tambahkan halamannya di `sideba
 - [ ] ...
 ````
 
-State tanpa `img` tampil sebagai kotak *Belum didesain*. `<DrawioViewer />` tanpa `src` tampil sebagai *Activity diagram belum dibuat*. Gambar layar disimpan di `docs/public/screens/`, file diagram di `docs/public/diagram/`.
+State tanpa `img` tampil sebagai kotak *Belum didesain*. `<DrawioViewer />` tanpa `src` tampil sebagai *Activity diagram belum dibuat*. Keputusan yang sudah diputuskan dipindah ke isi halaman (aturan, tabel, atau edge case), lalu dihapus dari **Keputusan terbuka**. Kalau daftarnya kosong, hapus bagiannya. Gambar layar disimpan di `docs/public/screens/`, file diagram di `docs/public/diagram/`.

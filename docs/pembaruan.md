@@ -6,6 +6,24 @@
 
 <div class="upd">
 
+- **[Detail artikel](/konten/artikel)** <Badge type="tip" text="Baru" />  
+  Desain halaman baca artikel, disamakan dengan admin Artikel: isi hanya pakai format yang ada di editor admin, author tampil di meta, kategori di customer pakai nama kategori admin. Semua artikel gratis, tidak ada artikel khusus member. Tanpa breadcrumb (detail pakai tombol "Kembali ke Artikel") dan tanpa tombol bagikan. Tambah activity diagram dan 3 state: Belum ada artikel, Tidak ada hasil, Artikel tidak ditemukan. Badge role jadi Publik.
+- **[Pengaturan toko](/toko/admin-pengaturan-toko)** <Badge type="warning" text="Ubah" />  
+  Alamat lengkap jadi textarea, kode pos pindah ke baris wilayah (tetap wajib). Mode libur: toggle di atas field pesan, field pesan selalu tampil, mati manual. State error baru (field merah + pesan).
+- **[Kategori produk](/toko/admin-kategori-produk#edge-case)** <Badge type="tip" text="Baru" />  
+  Validasi nama pakai pesan merah di bawah field (kosong, lebih dari 30 karakter, nama sudah dipakai). State error baru di desain dan halaman ini. Satu produk tetap satu kategori.
+- **[Kategori produk](/toko/admin-kategori-produk)** <Badge type="warning" text="Ubah" />  
+  Jumlah produk jadi teks biasa (tidak bisa diklik ke Daftar produk) supaya sederhana untuk MVP.
+- **Keputusan terbuka yang sudah selesai** <Badge type="danger" text="Hapus" />  
+  Poin yang sudah diputuskan dihapus dari daftar (isinya sudah ada di halaman). Berlaku di Produk (admin), Checkout, dan Pesanan.
+- **[Produk (admin)](/toko/admin-produk#aturan-foto-sku-stok-menipis)** <Badge type="warning" text="Ubah" />  
+  Keputusan terbuka diputuskan, mengikuti Shopee: foto maks 2 MB (JPG / PNG / WebP, min. 500×500 px), SKU opsional tanpa dibuat otomatis, stok menipis ≤ 5 sebagai aturan tetap sistem.
+- **Sidebar per role** <Badge type="warning" text="Ubah" />  
+  Menu kiri sekarang dikelompokkan **Customer** dan **Admin**, di bawahnya modul. Tiap halaman punya badge kecil: **Ready** (siap dikoding) atau **Design** (masih didesain).
+- **Activity diagram baru** <Badge type="tip" text="Baru" />  
+  [Voucher (admin)](/promo/admin-voucher#activity-diagram), [Voucher & kode](/promo/voucher-saya#activity-diagram) (dapat & pakai voucher hadiah), [Kategori produk](/toko/admin-kategori-produk#activity-diagram), dan [Pengaturan toko](/toko/admin-pengaturan-toko#activity-diagram). Sekarang semua halaman fitur punya activity diagram.
+- **Badge status di judul halaman** <Badge type="danger" text="Hapus" />  
+  Label Draft / Usulan / Review di sebelah judul tiap halaman dihapus.
 - **Dokumentasi dipecah per modul** <Badge type="warning" text="Ubah" />  
   Folder `customer/` dan `admin/` diganti folder per modul: `konten/`, `akun/`, `kelas/`, `langganan/`, `toko/`, `promo/`. Halaman admin diberi awalan `admin-` (contoh `/toko/admin-produk`). Sidebar tiap modul dibagi sub-grup Customer dan Admin. Alamat lama (`/customer/...`, `/admin/...`) tidak dipakai lagi. Checkout pindah ke `/toko/checkout`, Voucher & kode ke `/promo/voucher-saya`.
 - **[Voucher MVP](/promo/admin-voucher)** <Badge type="warning" text="Ubah" />  

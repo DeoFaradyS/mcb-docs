@@ -6,7 +6,8 @@
 2. Tiap halaman berisi **User Interface → Activity diagram → State → Halaman & redirect → Edge case**.
 3. Detail desain ada di **Figma**. Link ada di bagian atas tiap halaman.
 4. Cek [Pembaruan](/pembaruan) untuk tahu apa yang baru berubah.
-5. Ada yang tidak jelas? Tanya designer, jangan ditebak.
+5. Mau coba prototype: klik **Unduh file FigCraft** di atas halaman, buka di FigCraft, lalu tekan **Present** dan pilih flow-nya.
+6. Ada yang tidak jelas? Tanya designer, jangan ditebak.
 
 ## Arti status
 

@@ -1,5 +1,14 @@
 import { defineConfig } from 'vitepress'
 
+// Status halaman di sidebar: 'ready' = siap dikoding, 'design' = masih didesain
+const p = (text: string, link: string, status: 'ready' | 'design') => ({
+  text: `${text}<span class="sb-badge sb-${status}">${status === 'ready' ? 'Ready' : 'Design'}</span>`,
+  link
+})
+
+// Label role di sidebar (Customer / Admin)
+const role = (name: string) => ({ text: `<span class="sb-role">${name}</span>`, items: [] })
+
 export default defineConfig({
   lang: 'id-ID',
   title: 'MCB Docs',
@@ -31,82 +40,51 @@ export default defineConfig({
           { text: 'Pembaruan', link: '/pembaruan' }
         ]
       },
-      {
-        text: 'Konten',
-        collapsed: false,
-        items: [
-          { text: 'Customer', items: [
-            { text: 'Beranda', link: '/konten/beranda' },
-            { text: 'Artikel', link: '/konten/artikel' }
-          ] }
-        ]
-      },
-      {
-        text: 'Akun',
-        collapsed: false,
-        items: [
-          { text: 'Customer', items: [
-            { text: 'Masuk & daftar', link: '/akun/masuk' },
-            { text: 'Profil', link: '/akun/profil' }
-          ] },
-          { text: 'Admin', items: [
-            { text: 'Masuk admin', link: '/akun/admin-masuk' }
-          ] }
-        ]
-      },
-      {
-        text: 'Kelas',
-        collapsed: false,
-        items: [
-          { text: 'Customer', items: [
-            { text: 'Katalog kelas', link: '/kelas/katalog' },
-            { text: 'Detail modul', link: '/kelas/detail-modul' },
-            { text: 'Kelas saya', link: '/kelas/kelas-saya' }
-          ] },
-          { text: 'Admin', items: [
-            { text: 'Kelas', link: '/kelas/admin-kelas' }
-          ] }
-        ]
-      },
-      {
-        text: 'Langganan',
-        collapsed: false,
-        items: [
-          { text: 'Customer', items: [
-            { text: 'Paket & langganan', link: '/langganan/paket' }
-          ] }
-        ]
-      },
-      {
-        text: 'Toko',
-        collapsed: false,
-        items: [
-          { text: 'Customer', items: [
-            { text: 'Produk', link: '/toko/produk' },
-            { text: 'Keranjang', link: '/toko/keranjang' },
-            { text: 'Checkout', link: '/toko/checkout' },
-            { text: 'Pesanan', link: '/toko/pesanan' }
-          ] },
-          { text: 'Admin', items: [
-            { text: 'Produk', link: '/toko/admin-produk' },
-            { text: 'Pesanan', link: '/toko/admin-pesanan' },
-            { text: 'Kategori produk', link: '/toko/admin-kategori-produk' },
-            { text: 'Pengaturan toko', link: '/toko/admin-pengaturan-toko' }
-          ] }
-        ]
-      },
-      {
-        text: 'Promo',
-        collapsed: false,
-        items: [
-          { text: 'Customer', items: [
-            { text: 'Voucher & kode', link: '/promo/voucher-saya' }
-          ] },
-          { text: 'Admin', items: [
-            { text: 'Voucher', link: '/promo/admin-voucher' }
-          ] }
-        ]
-      },
+
+      role('Customer'),
+      { text: 'Konten', items: [
+        p('Beranda', '/konten/beranda', 'design'),
+        p('Artikel', '/konten/artikel', 'design')
+      ] },
+      { text: 'Akun', items: [
+        p('Masuk & daftar', '/akun/masuk', 'ready'),
+        p('Profil', '/akun/profil', 'design')
+      ] },
+      { text: 'Kelas', items: [
+        p('Katalog kelas', '/kelas/katalog', 'design'),
+        p('Detail modul', '/kelas/detail-modul', 'design'),
+        p('Kelas saya', '/kelas/kelas-saya', 'design')
+      ] },
+      { text: 'Langganan', items: [
+        p('Paket & langganan', '/langganan/paket', 'design')
+      ] },
+      { text: 'Toko', items: [
+        p('Produk', '/toko/produk', 'design'),
+        p('Keranjang', '/toko/keranjang', 'design'),
+        p('Checkout', '/toko/checkout', 'design'),
+        p('Pesanan', '/toko/pesanan', 'design')
+      ] },
+      { text: 'Promo', items: [
+        p('Voucher & kode', '/promo/voucher-saya', 'design')
+      ] },
+
+      role('Admin'),
+      { text: 'Akun', items: [
+        p('Masuk admin', '/akun/admin-masuk', 'ready')
+      ] },
+      { text: 'Kelas', items: [
+        p('Kelas', '/kelas/admin-kelas', 'design')
+      ] },
+      { text: 'Toko', items: [
+        p('Produk', '/toko/admin-produk', 'design'),
+        p('Pesanan', '/toko/admin-pesanan', 'design'),
+        p('Kategori', '/toko/admin-kategori-produk', 'ready'),
+        p('Pengaturan toko', '/toko/admin-pengaturan-toko', 'ready')
+      ] },
+      { text: 'Promo', items: [
+        p('Voucher', '/promo/admin-voucher', 'design')
+      ] },
+
       {
         text: 'Panduan',
         collapsed: true,

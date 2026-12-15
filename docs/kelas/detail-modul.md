@@ -1,8 +1,8 @@
-# Detail modul <Badge type="info" text="Draft" />
-
-<p class="lead">Isi modul: daftar materi, durasi, dan level. Materi preview bisa ditonton gratis, materi lain terbuka sesuai paket.</p>
+# Detail modul
 
 <FeatureMeta :role="['Guest', 'Member', 'Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
+
+<p class="lead">Isi modul: daftar materi, durasi, dan level. Materi preview bisa ditonton gratis, materi lain terbuka sesuai paket.</p>
 
 ## User Interface
 

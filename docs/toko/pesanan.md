@@ -1,8 +1,8 @@
-# Pesanan <Badge type="info" text="Draft" />
-
-<p class="lead">Riwayat pesanan produk fisik dan detailnya per status, termasuk tracking pengiriman dan beri ulasan setelah pesanan selesai.</p>
+# Pesanan
 
 <FeatureMeta :role="['Member', 'Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
+
+<p class="lead">Riwayat pesanan produk fisik dan detailnya per status, termasuk tracking pengiriman dan beri ulasan setelah pesanan selesai.</p>
 
 ## User Interface
 
@@ -80,6 +80,5 @@ Status **Menunggu pickup** di admin tampil sebagai **Dikemas** untuk pembeli.
 
 - [ ] **Pesanan dibatalkan admin** (perlu diskusi tim): kapan boleh, refund kalau sudah dibayar, masih boleh batal setelah ada resi, notifikasi ke pembeli, voucher kembali atau hangus, stok kembali otomatis
 - [ ] Data tracking diambil dari mana
-- [x] Batas waktu memberi ulasan: **tanpa batas** di MVP. Pesanan Selesai bisa diulas kapan saja, 1 kali per pesanan
 - [ ] Upload foto di ulasan (belum masuk MVP)
 - [ ] Filter Dibatalkan perlu ditambah di daftar pesanan?

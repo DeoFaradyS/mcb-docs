@@ -1,8 +1,8 @@
-# Kelas <Badge type="info" text="Usulan" />
-
-<p class="lead">Admin membuat kelas dan mengisi materinya dalam satu halaman. Satu kelas berisi banyak materi berurutan. Tiap materi boleh berisi video, teks, atau keduanya, ditambah lampiran file.</p>
+# Kelas
 
 <FeatureMeta :role="['Admin']" ds="Preline" file="/files/mcb-admin-kelas.figcraft" />
+
+<p class="lead">Admin membuat kelas dan mengisi materinya dalam satu halaman. Satu kelas berisi banyak materi berurutan. Tiap materi boleh berisi video, teks, atau keduanya, ditambah lampiran file.</p>
 
 ## Struktur konten
 

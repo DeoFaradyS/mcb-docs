@@ -1,8 +1,8 @@
-# Checkout <Badge type="info" text="Draft" />
-
-<p class="lead">Isi alamat, pilih kurir dan metode pembayaran, lalu bayar. Voucher dari Keranjang ikut terbawa dan masih bisa diganti. Total selalu dihitung server.</p>
+# Checkout
 
 <FeatureMeta :role="['Member', 'Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
+
+<p class="lead">Isi alamat, pilih kurir dan metode pembayaran, lalu bayar. Voucher dari Keranjang ikut terbawa dan masih bisa diganti. Total selalu dihitung server.</p>
 
 ## User Interface
 
@@ -87,8 +87,4 @@ Popup pembayaran di desain cuma ilustrasi. Tampilan aslinya milik Midtrans, tida
 
 ## Keputusan terbuka
 
-- [x] Kurir: yang dicentang admin di [Pengaturan toko](/toko/admin-pengaturan-toko), ongkir dari RajaOngkir
-- [x] Batas waktu bayar: 24 jam (aturan tetap sistem), lewat itu dibatalkan otomatis
-- [x] Biaya layanan: tidak ada
-- [x] Payment gateway: Midtrans (sementara)
 - [ ] Kalau pakai Midtrans Snap, metode pembayaran bisa dipilih di popup Midtrans dan bagian **Metode pembayaran** di Checkout bisa dihapus. Cek dengan dev

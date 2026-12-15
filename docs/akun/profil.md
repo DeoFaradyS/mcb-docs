@@ -1,8 +1,8 @@
-# Profil <Badge type="info" text="Draft" />
-
-<p class="lead">Member mengubah data akun: foto, nama, nama tampilan, dan nomor WhatsApp. Email mengikuti akun Google.</p>
+# Profil
 
 <FeatureMeta :role="['Member', 'Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
+
+<p class="lead">Member mengubah data akun: foto, nama, nama tampilan, dan nomor WhatsApp. Email mengikuti akun Google.</p>
 
 ## User Interface
 

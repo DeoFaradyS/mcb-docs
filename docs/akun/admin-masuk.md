@@ -1,8 +1,8 @@
-# Masuk <Badge type="warning" text="Review" />
-
-<p class="lead">Admin masuk lewat portal terpisah dengan email dan kata sandi. Tanpa Google, daftar, atau lupa kata sandi. Akun admin dibuat langsung oleh dev.</p>
+# Masuk
 
 <FeatureMeta :role="['Admin']" ds="Preline" file="/files/mcb-admin-akun.figcraft" />
+
+<p class="lead">Admin masuk lewat portal terpisah dengan email dan kata sandi. Tanpa Google, daftar, atau lupa kata sandi. Akun admin dibuat langsung oleh dev.</p>
 
 ## User Interface
 

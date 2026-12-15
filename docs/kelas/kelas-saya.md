@@ -1,8 +1,8 @@
-# Kelas saya <Badge type="info" text="Draft" />
-
-<p class="lead">Modul yang sedang dipelajari beserta progresnya. Tombol Lanjutkan membuka materi terakhir.</p>
+# Kelas saya
 
 <FeatureMeta :role="['Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
+
+<p class="lead">Modul yang sedang dipelajari beserta progresnya. Tombol Lanjutkan membuka materi terakhir.</p>
 
 ## User Interface
 

@@ -1,8 +1,8 @@
-# Keranjang <Badge type="info" text="Draft" />
-
-<p class="lead">Daftar produk yang akan dibeli: pilih produk, ubah jumlah, hapus, pakai voucher, lalu lanjut ke Checkout.</p>
+# Keranjang
 
 <FeatureMeta :role="['Member', 'Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
+
+<p class="lead">Daftar produk yang akan dibeli: pilih produk, ubah jumlah, hapus, pakai voucher, lalu lanjut ke Checkout.</p>
 
 ## User Interface
 

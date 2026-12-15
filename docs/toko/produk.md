@@ -1,8 +1,8 @@
-# Produk <Badge type="info" text="Draft" />
-
-<p class="lead">Katalog produk fisik dengan cari, filter, dan urutan, plus detail produk: galeri, varian, stok, deskripsi, dan ulasan.</p>
+# Produk
 
 <FeatureMeta :role="['Guest', 'Member', 'Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
+
+<p class="lead">Katalog produk fisik dengan cari, filter, dan urutan, plus detail produk: galeri, varian, stok, deskripsi, dan ulasan.</p>
 
 ## User Interface
 

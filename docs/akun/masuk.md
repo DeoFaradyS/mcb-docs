@@ -1,8 +1,8 @@
-# Masuk & daftar <Badge type="warning" text="Review" />
-
-<p class="lead">Masuk dan daftar jadi satu, hanya lewat Google, dalam bentuk modal di atas halaman yang sedang dibuka. Email baru otomatis dibuatkan akun, email lama langsung masuk.</p>
+# Masuk & daftar
 
 <FeatureMeta :role="['Guest', 'Member']" flow ds="MCB" file="/files/mcb-customer.figcraft" />
+
+<p class="lead">Masuk dan daftar jadi satu, hanya lewat Google, dalam bentuk modal di atas halaman yang sedang dibuka. Email baru otomatis dibuatkan akun, email lama langsung masuk.</p>
 
 ## User Interface
 

@@ -1,8 +1,8 @@
-# Voucher & kode <Badge type="info" text="Usulan" />
-
-<p class="lead">Halaman akun untuk melihat dan memakai voucher hadiah dari pembelian produk, serta menukar kode dari giveaway atau event. Dulu bernama Redeem kode.</p>
+# Voucher & kode
 
 <FeatureMeta :role="['Member', 'Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
+
+<p class="lead">Halaman akun untuk melihat dan memakai voucher hadiah dari pembelian produk, serta menukar kode dari giveaway atau event. Dulu bernama Redeem kode.</p>
 
 ## Voucher saya
 
@@ -21,6 +21,10 @@ Aturan voucher hadiah lengkap ada di [Voucher (admin)](/promo/admin-voucher#vouc
 <StateGrid>
   <StateCard name="Voucher & kode" when="mcb-customer · Voucher & kode" img="/screens/voucher-saya.png" />
 </StateGrid>
+
+## Activity diagram
+
+<DrawioViewer src="/diagram/voucher-hadiah.drawio" />
 
 ## State
 

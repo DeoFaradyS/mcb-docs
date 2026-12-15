@@ -17,14 +17,14 @@ title: Ringkasan
 
 Fitur dikelompokkan per urusan bisnis. Desain dan dokumentasi mengikuti pembagian yang sama: tiap modul punya folder sendiri (`konten/`, `akun/`, `kelas/`, `langganan/`, `toko/`, `promo/`), halaman admin diberi awalan `admin-`.
 
-| Modul | Customer | Admin | Status |
-|---|---|---|---|
-| **Konten** | [Beranda](/konten/beranda), [artikel](/konten/artikel) | Artikel, kontak | Sudah ada |
-| **Akun** | [Masuk Google](/akun/masuk), [profil](/akun/profil) | [Masuk admin](/akun/admin-masuk) | Sudah ada |
-| **Kelas** | [Katalog kelas](/kelas/katalog), [detail modul](/kelas/detail-modul), [kelas saya](/kelas/kelas-saya) | [Kelas](/kelas/admin-kelas), kategori kelas, author, video | Redesign |
-| **Langganan** | [Paket, bayar, ganti / berhenti](/langganan/paket) | Paket, transaksi langganan, member | Redesign |
-| **Toko** | [Produk](/toko/produk), [keranjang](/toko/keranjang), [checkout](/toko/checkout), [pesanan](/toko/pesanan) | [Produk](/toko/admin-produk), [pesanan](/toko/admin-pesanan), [kategori produk](/toko/admin-kategori-produk), [pengaturan toko](/toko/admin-pengaturan-toko) | <Badge type="warning" text="Review" /> |
-| **Promo** | [Voucher & kode](/promo/voucher-saya), pasang voucher di keranjang / checkout / bayar paket | [Voucher](/promo/admin-voucher) | <Badge type="warning" text="Review" /> |
+| Modul | Customer | Admin |
+|---|---|---|
+| **Konten** | [Beranda](/konten/beranda), [artikel](/konten/artikel) | Artikel, kontak |
+| **Akun** | [Masuk Google](/akun/masuk), [profil](/akun/profil) | [Masuk admin](/akun/admin-masuk) |
+| **Kelas** | [Katalog kelas](/kelas/katalog), [detail modul](/kelas/detail-modul), [kelas saya](/kelas/kelas-saya) | [Kelas](/kelas/admin-kelas), kategori kelas, author, video |
+| **Langganan** | [Paket, bayar, ganti / berhenti](/langganan/paket) | Paket, transaksi langganan, member |
+| **Toko** | [Produk](/toko/produk), [keranjang](/toko/keranjang), [checkout](/toko/checkout), [pesanan](/toko/pesanan) | [Produk](/toko/admin-produk), [pesanan](/toko/admin-pesanan), [kategori produk](/toko/admin-kategori-produk), [pengaturan toko](/toko/admin-pengaturan-toko) |
+| **Promo** | [Voucher & kode](/promo/voucher-saya), pasang voucher di keranjang / checkout / bayar paket | [Voucher](/promo/admin-voucher) |
 
 ::: info Kenapa Promo modul sendiri
 Voucher dipakai oleh Toko (produk) dan Langganan (paket). Aturannya diatur dari satu tempat supaya tidak dobel.
@@ -98,6 +98,7 @@ Customer masuk dan daftar **hanya dengan Google**. Admin masuk lewat portal terp
 
 | Status | Arti |
 |---|---|
-| <Badge type="info" text="Draft" /> | Masih dibahas, jangan dikoding |
-| <Badge type="warning" text="Review" /> | Siap dicek dev |
-| <Badge type="tip" text="Final" /> | Siap dikoding |
+| <span class="sb-badge sb-ready">Ready</span> | Siap dikoding |
+| <span class="sb-badge sb-design">Design</span> | Masih didesain / dibahas, jangan dikoding dulu |
+
+Status tiap halaman tampil di menu kiri, di sebelah nama halaman.

@@ -1,12 +1,8 @@
-# Voucher <Badge type="info" text="Usulan" />
-
-<p class="lead">Admin membuat voucher untuk potongan harga produk toko dan paket langganan. Versi MVP cukup 2 jenis: <b>Kode diskon</b> yang diketik pembeli, dan <b>Voucher hadiah</b> yang otomatis masuk ke akun setelah beli produk tertentu.</p>
+# Voucher
 
 <FeatureMeta :role="['Admin']" ds="Preline" file="/files/mcb-admin-promo.figcraft" />
 
-::: tip Desain & prototype
-Unduh file FigCraft di atas, buka di FigCraft, lalu tekan **Present**. Pilih flow **Promo: voucher**. Tombol + Tambah voucher, kartu Jenis voucher, Simpan, dan Batal bisa diklik.
-:::
+<p class="lead">Admin membuat voucher untuk potongan harga produk toko dan paket langganan. Versi MVP cukup 2 jenis: <b>Kode diskon</b> yang diketik pembeli, dan <b>Voucher hadiah</b> yang otomatis masuk ke akun setelah beli produk tertentu.</p>
 
 ## Jenis voucher
 
@@ -67,6 +63,10 @@ Unduh file FigCraft di atas, buka di FigCraft, lalu tekan **Present**. Pilih flo
   <StateCard name="Daftar voucher" when="mcb-admin-promo · Voucher" img="/screens/admin-voucher.png" />
   <StateCard name="Tambah voucher" when="mcb-admin-promo · Voucher" img="/screens/admin-voucher-form.png" />
 </StateGrid>
+
+## Activity diagram
+
+<DrawioViewer src="/diagram/voucher-admin.drawio" />
 
 ## State
 

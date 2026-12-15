@@ -1,8 +1,8 @@
-# Paket & langganan <Badge type="info" text="Draft" />
-
-<p class="lead">Status langganan dan riwayat pembayaran, ganti paket, bayar, dan berhenti. Nama paket dan modul yang terbuka diatur client.</p>
+# Paket & langganan
 
 <FeatureMeta :role="['Member', 'Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
+
+<p class="lead">Status langganan dan riwayat pembayaran, ganti paket, bayar, dan berhenti. Nama paket dan modul yang terbuka diatur client.</p>
 
 ## User Interface
 

@@ -1,13 +1,8 @@
-# Pesanan <Badge type="info" text="Usulan" />
-
-<p class="lead">Admin memproses pesanan toko seperti di Shopee: kemas, atur pengiriman, lalu cetak label. Resi dibuat otomatis lewat RajaOngkir (Komerce), status pengiriman berubah sendiri.</p>
+# Pesanan
 
 <FeatureMeta :role="['Admin']" ds="Preline" file="/files/mcb-admin-toko.figcraft" />
 
-::: tip Desain & prototype
-Unduh file FigCraft di atas, buka di FigCraft, lalu tekan **Present** (Alt+Cmd+Enter / Alt+Ctrl+Enter). Pilih flow **Produk**, **Pesanan**, **Kategori produk**, atau **Pengaturan toko**. Tombol, tab, dan menu sidebar Toko bisa diklik.
-:::
-
+<p class="lead">Admin memproses pesanan toko seperti di Shopee: kemas, atur pengiriman, lalu cetak label. Resi dibuat otomatis lewat RajaOngkir (Komerce), status pengiriman berubah sendiri.</p>
 
 ## Alur pesanan
 
@@ -38,10 +33,6 @@ Belum bayar → Perlu dikemas → Menunggu pickup → Dikirim → Selesai
 | **Keterangan di bawah status** | Belum bayar: *Batal otomatis …* (merah). Perlu dikemas: *Kemas sebelum …* (oranye) / *Lewat batas kemas* (merah). Menunggu pickup: jadwal pickup atau *Antar ke agen*. Dikirim: no. resi. Selesai: tanggal diterima. Dibatalkan: alasan (*Tidak dibayar* / *Dibatalkan admin*) |
 | **Aksi** | Perlu dikemas: **Atur kirim**. Menunggu pickup: **Cetak label**. Lainnya: **Lihat** |
 | **Detail** | Status, produk & rincian harga, **catatan pembeli**, **riwayat pesanan** (waktu · kejadian · oleh), pengiriman, alamat + **Hubungi via WhatsApp**, pembayaran |
-
-::: info Tidak masuk MVP
-Aksi massal (atur kirim / cetak label sekaligus), tab Pengembalian & Pengiriman gagal (ditangani manual), chat di aplikasi.
-:::
 
 ::: tip Integrasi
 RajaOngkir (Komerce) **Delivery Order API**: buat order, request pickup, cetak label, lacak, batal, dan webhook status. Admin tidak mengetik resi manual.

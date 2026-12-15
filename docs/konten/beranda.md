@@ -1,8 +1,8 @@
-# Beranda <Badge type="info" text="Draft" />
-
-<p class="lead">Halaman depan: hero, produk, kelas, paket, FAQ, artikel, dan footer.</p>
+# Beranda
 
 <FeatureMeta :role="['Guest', 'Member', 'Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
+
+<p class="lead">Halaman depan: hero, produk, kelas, paket, FAQ, artikel, dan footer.</p>
 
 ## User Interface
 

@@ -1,8 +1,8 @@
-# Katalog kelas <Badge type="info" text="Draft" />
-
-<p class="lead">Daftar kelas dengan pencarian, filter paket, dan urutan.</p>
+# Katalog kelas
 
 <FeatureMeta :role="['Guest', 'Member', 'Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
+
+<p class="lead">Daftar kelas dengan pencarian, filter paket, dan urutan.</p>
 
 ## User Interface
 
