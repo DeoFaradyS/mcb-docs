@@ -2,11 +2,13 @@
 
 <p class="lead">Daftar artikel. Detail artikel belum ada desainnya dan memakai tampilan lama dulu.</p>
 
-<FeatureMeta :role="['Guest', 'Member', 'Langganan']" ds="MCB" figma="https://www.figma.com" />
+<FeatureMeta :role="['Guest', 'Member', 'Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
 
 ## User Interface
 
-<Screen src="/screens/artikel.png" name="Artikel" source="mcb-new · Artikel" />
+<StateGrid>
+  <StateCard name="Artikel" when="mcb-customer · Artikel" img="/screens/artikel.png" />
+</StateGrid>
 
 ## Activity diagram
 

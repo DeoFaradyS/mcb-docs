@@ -2,11 +2,13 @@
 
 <p class="lead">Halaman depan: hero, produk, kelas, paket, FAQ, artikel, dan footer.</p>
 
-<FeatureMeta :role="['Guest', 'Member', 'Langganan']" ds="MCB" figma="https://www.figma.com" />
+<FeatureMeta :role="['Guest', 'Member', 'Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
 
 ## User Interface
 
-<Screen src="/screens/beranda.png" name="Beranda" source="mcb-new · Home" />
+<StateGrid>
+  <StateCard name="Beranda" when="mcb-customer · Beranda" img="/screens/beranda.png" />
+</StateGrid>
 
 ## Activity diagram
 

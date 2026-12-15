@@ -5,7 +5,7 @@
 | | MCB | Preline |
 |---|---|---|
 | **Dipakai di** | Landing + semua halaman customer | Panel admin |
-| **File FigCraft** | `mcb-new` (Untitled.figcraft) | `mcb-admin.figcraft` |
+| **File FigCraft** | `mcb-customer.figcraft` | `mcb-admin-<modul>.figcraft` (satu file per modul; komponen di `mcb-admin-umum`) |
 | **Tampilan** | Gelap, aksen kuning, judul Chakra Petch, teks Inter | Terang, aksen biru, Inter |
 | **Komponen** | Button, Input, Alert, Badge, Card, Navigation, dll. di file | Dari [Preline UI](https://preline.co) (template CMS) |
 

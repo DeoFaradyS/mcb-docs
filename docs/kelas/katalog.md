@@ -2,11 +2,13 @@
 
 <p class="lead">Daftar kelas dengan pencarian, filter paket, dan urutan.</p>
 
-<FeatureMeta :role="['Guest', 'Member', 'Langganan']" ds="MCB" figma="https://www.figma.com" />
+<FeatureMeta :role="['Guest', 'Member', 'Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
 
 ## User Interface
 
-<Screen src="/screens/kelas.png" name="Kelas" source="mcb-new · Kelas" />
+<StateGrid>
+  <StateCard name="Kelas" when="mcb-customer · Kelas" img="/screens/kelas.png" />
+</StateGrid>
 
 ## Activity diagram
 

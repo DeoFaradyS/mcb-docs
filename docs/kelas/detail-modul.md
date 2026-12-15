@@ -2,11 +2,13 @@
 
 <p class="lead">Isi modul: daftar materi, durasi, dan level. Materi preview bisa ditonton gratis, materi lain terbuka sesuai paket.</p>
 
-<FeatureMeta :role="['Guest', 'Member', 'Langganan']" ds="MCB" figma="https://www.figma.com" />
+<FeatureMeta :role="['Guest', 'Member', 'Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
 
 ## User Interface
 
-<Screen src="/screens/kelas-detail.png" name="Detail modul" source="mcb-new · Kelas" />
+<StateGrid>
+  <StateCard name="Detail modul" when="mcb-customer · Kelas" img="/screens/kelas-detail.png" />
+</StateGrid>
 
 ## Activity diagram
 

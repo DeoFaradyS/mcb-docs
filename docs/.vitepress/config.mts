@@ -11,14 +11,12 @@ export default defineConfig({
   // File lama yang sudah diganti, tidak ikut dipublikasikan
   srcExclude: [
     'auth/**', 'paket.md', 'voucher.md', 'video.md', 'artikel.md', 'transaksi.md', 'profil.md', 'changelog.md',
-    'pengenalan/**',
-    'akun/**', 'kelas/**', 'langganan/**', 'toko/**', 'konten/**'
+    'pengenalan/**', 'customer/**', 'admin/**'
   ],
 
   themeConfig: {
     nav: [
-      { text: 'Customer', link: '/customer/masuk' },
-      { text: 'Admin', link: '/admin/masuk' },
+      { text: 'Modul', link: '/#modul' },
       { text: 'Pembaruan', link: '/pembaruan' },
       { text: 'Figma', link: 'https://www.figma.com' }
     ],
@@ -28,42 +26,85 @@ export default defineConfig({
         text: 'Proyek',
         items: [
           { text: 'Ringkasan', link: '/' },
+          { text: 'Pembagian modul', link: '/#modul' },
           { text: 'Hak akses', link: '/hak-akses' },
           { text: 'Pembaruan', link: '/pembaruan' }
         ]
       },
       {
-        text: 'Customer',
+        text: 'Konten',
+        collapsed: false,
         items: [
-          { text: 'Masuk & daftar', link: '/customer/masuk' },
-          { text: 'Beranda', link: '/customer/beranda' },
-          { text: 'Katalog kelas', link: '/customer/katalog-kelas' },
-          { text: 'Detail modul', link: '/customer/detail-modul' },
-          { text: 'Kelas saya', link: '/customer/kelas-saya' },
-          { text: 'Paket & langganan', link: '/customer/paket' },
-          { text: 'Tukar kode', link: '/customer/tukar-kode' },
-          { text: 'Produk', link: '/customer/produk' },
-          { text: 'Keranjang', link: '/customer/keranjang' },
-          { text: 'Pembayaran', link: '/customer/pembayaran' },
-          { text: 'Pesanan', link: '/customer/pesanan' },
-          { text: 'Artikel', link: '/customer/artikel' },
-          { text: 'Profil', link: '/customer/profil' }
+          { text: 'Customer', items: [
+            { text: 'Beranda', link: '/konten/beranda' },
+            { text: 'Artikel', link: '/konten/artikel' }
+          ] }
         ]
       },
       {
-        text: 'Admin',
+        text: 'Akun',
+        collapsed: false,
         items: [
-          { text: 'Masuk', link: '/admin/masuk' },
-          { text: 'Kelas', link: '/admin/kelas' }
+          { text: 'Customer', items: [
+            { text: 'Masuk & daftar', link: '/akun/masuk' },
+            { text: 'Profil', link: '/akun/profil' }
+          ] },
+          { text: 'Admin', items: [
+            { text: 'Masuk admin', link: '/akun/admin-masuk' }
+          ] }
+        ]
+      },
+      {
+        text: 'Kelas',
+        collapsed: false,
+        items: [
+          { text: 'Customer', items: [
+            { text: 'Katalog kelas', link: '/kelas/katalog' },
+            { text: 'Detail modul', link: '/kelas/detail-modul' },
+            { text: 'Kelas saya', link: '/kelas/kelas-saya' }
+          ] },
+          { text: 'Admin', items: [
+            { text: 'Kelas', link: '/kelas/admin-kelas' }
+          ] }
+        ]
+      },
+      {
+        text: 'Langganan',
+        collapsed: false,
+        items: [
+          { text: 'Customer', items: [
+            { text: 'Paket & langganan', link: '/langganan/paket' }
+          ] }
         ]
       },
       {
         text: 'Toko',
+        collapsed: false,
         items: [
-          { text: 'Produk', link: '/admin/produk' },
-          { text: 'Pesanan', link: '/admin/pesanan' },
-          { text: 'Kategori produk', link: '/admin/kategori-produk' },
-          { text: 'Pengaturan toko', link: '/admin/pengaturan-toko' }
+          { text: 'Customer', items: [
+            { text: 'Produk', link: '/toko/produk' },
+            { text: 'Keranjang', link: '/toko/keranjang' },
+            { text: 'Checkout', link: '/toko/checkout' },
+            { text: 'Pesanan', link: '/toko/pesanan' }
+          ] },
+          { text: 'Admin', items: [
+            { text: 'Produk', link: '/toko/admin-produk' },
+            { text: 'Pesanan', link: '/toko/admin-pesanan' },
+            { text: 'Kategori produk', link: '/toko/admin-kategori-produk' },
+            { text: 'Pengaturan toko', link: '/toko/admin-pengaturan-toko' }
+          ] }
+        ]
+      },
+      {
+        text: 'Promo',
+        collapsed: false,
+        items: [
+          { text: 'Customer', items: [
+            { text: 'Voucher & kode', link: '/promo/voucher-saya' }
+          ] },
+          { text: 'Admin', items: [
+            { text: 'Voucher', link: '/promo/admin-voucher' }
+          ] }
         ]
       },
       {

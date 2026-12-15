@@ -2,17 +2,16 @@
 
 <p class="lead">Status langganan dan riwayat pembayaran, ganti paket, bayar, dan berhenti. Nama paket dan modul yang terbuka diatur client.</p>
 
-<FeatureMeta :role="['Member', 'Langganan']" ds="MCB" figma="https://www.figma.com" />
+<FeatureMeta :role="['Member', 'Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
 
 ## User Interface
 
-<Screen src="/screens/langganan.png" name="Langganan" source="mcb-new · Langganan" />
-
-<Screen src="/screens/langganan-ganti.png" name="Ganti paket" source="mcb-new · Langganan" />
-
-<Screen src="/screens/langganan-pembayaran.png" name="Pembayaran paket" source="mcb-new · Langganan" />
-
-<Screen src="/screens/langganan-berhenti.png" name="Konfirmasi berhenti" source="mcb-new · Langganan" />
+<StateGrid>
+  <StateCard name="Langganan" when="mcb-customer · Langganan" img="/screens/langganan.png" />
+  <StateCard name="Ganti paket" when="mcb-customer · Langganan" img="/screens/langganan-ganti.png" />
+  <StateCard name="Pembayaran paket" when="mcb-customer · Langganan" img="/screens/langganan-pembayaran.png" />
+  <StateCard name="Konfirmasi berhenti" when="mcb-customer · Langganan" img="/screens/langganan-berhenti.png" />
+</StateGrid>
 
 ## Activity diagram
 

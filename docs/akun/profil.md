@@ -2,11 +2,13 @@
 
 <p class="lead">Member mengubah data akun: foto, nama, nama tampilan, dan nomor WhatsApp. Email mengikuti akun Google.</p>
 
-<FeatureMeta :role="['Member', 'Langganan']" ds="MCB" figma="https://www.figma.com" />
+<FeatureMeta :role="['Member', 'Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
 
 ## User Interface
 
-<Screen src="/screens/profil.png" name="Profil" source="mcb-new · Profil" />
+<StateGrid>
+  <StateCard name="Profil" when="mcb-customer · Profil" img="/screens/profil.png" />
+</StateGrid>
 
 ## Activity diagram
 

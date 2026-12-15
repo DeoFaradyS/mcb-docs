@@ -2,11 +2,13 @@
 
 <p class="lead">Modul yang sedang dipelajari beserta progresnya. Tombol Lanjutkan membuka materi terakhir.</p>
 
-<FeatureMeta :role="['Langganan']" ds="MCB" figma="https://www.figma.com" />
+<FeatureMeta :role="['Langganan']" ds="MCB" file="/files/mcb-customer.figcraft" />
 
 ## User Interface
 
-<Screen src="/screens/kelas-saya.png" name="Kelas saya" source="mcb-new · Kelas saya" />
+<StateGrid>
+  <StateCard name="Kelas saya" when="mcb-customer · Kelas saya" img="/screens/kelas-saya.png" />
+</StateGrid>
 
 ## Activity diagram
 

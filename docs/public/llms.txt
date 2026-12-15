@@ -1,42 +1,53 @@
 # MCB Docs
 
-> Dokumentasi handover desain Class Microboy (aplikasi kelas video PUBG Mobile) ke developer. Berisi gambar UI, activity diagram, state, redirect, dan edge case per fitur. Desain ada di FigCraft (mcb-new, mcb-admin).
+> Dokumentasi handover desain Class Microboy (aplikasi kelas video PUBG Mobile + toko online) ke developer. Berisi gambar UI, activity diagram, state, redirect, dan edge case per fitur. Desain ada di FigCraft (mcb-customer satu file; admin satu file per modul: mcb-admin-umum, -akun, -kelas, -langganan, -toko, -promo, -konten).
 
 ## Umum
-- [Ringkasan](/mcb-docs/): apa itu MCB, latar belakang, role, sumber kebenaran (mcb-new = MCB untuk customer, mcb-admin = Preline untuk admin)
-- [Hak akses](/mcb-docs/hak-akses): tabel siapa bisa memakai fitur apa (Guest, Member, Langganan, Admin)
+- [Ringkasan](/mcb-docs/): apa itu MCB, pembagian modul, role, sumber kebenaran
+- [Hak akses](/mcb-docs/hak-akses): siapa bisa memakai fitur apa (Guest, Member, Langganan, Admin)
 - [Pembaruan](/mcb-docs/pembaruan): catatan perubahan per tanggal
 
-## Halaman fitur (folder customer/ dan admin/)
+## Struktur
+Satu folder per modul: konten/, akun/, kelas/, langganan/, toko/, promo/. Halaman admin diberi awalan admin- (contoh toko/admin-produk). Semua halaman fitur memakai struktur sama: User Interface, Activity diagram, State, Halaman & redirect, Edge case, Keputusan terbuka.
 
-Semua halaman fitur memakai struktur sama: User Interface, Activity diagram, State, Halaman & redirect, Edge case, Keputusan terbuka.
+## Konten
+- [Beranda](/mcb-docs/konten/beranda)
+- [Artikel](/mcb-docs/konten/artikel)
 
-- [Masuk & daftar](/mcb-docs/customer/masuk): customer hanya Google, satu tombol masuk dan daftar
-- [Masuk admin](/mcb-docs/admin/masuk): portal admin terpisah, email + kata sandi, belum ada super admin
-- [Kelas (admin)](/mcb-docs/admin/kelas): USULAN. Kategori → Kelas → Materi; materi = video dan/atau teks + lampiran opsional; progres 90% video atau Tandai selesai
-- [Produk (admin)](/mcb-docs/admin/produk): USULAN. Produk → variasi (maks 2 jenis: Warna, Ukuran, Isi, Model, Bahan, custom) → kombinasi (maks 50) dengan harga, stok, SKU opsional, aktif; berat wajib untuk ongkir RajaOngkir
-- [Pesanan (admin)](/mcb-docs/admin/pesanan): USULAN. Alur Shopee: Perlu dikemas → Atur pengiriman (pickup/drop-off) → resi otomatis via RajaOngkir/Komerce Delivery Order API → cetak label A6 → status Dikirim/Selesai via webhook
-- [Kategori produk (admin)](/mcb-docs/admin/kategori-produk): DRAFT. Kategori produk toko: nama, status, urutan; dipakai di form produk dan filter katalog
-- [Pengaturan toko (admin)](/mcb-docs/admin/pengaturan-toko): DRAFT. Info toko, alamat asal kirim, kurir aktif, batas waktu bayar
-- [Profil](/mcb-docs/customer/profil): ubah foto, nama, nama tampilan, WhatsApp
-- [Katalog kelas](/mcb-docs/customer/katalog-kelas): cari, filter paket, urutkan
-- [Detail modul](/mcb-docs/customer/detail-modul): materi, preview gratis, materi terkunci sesuai paket
-- [Kelas saya](/mcb-docs/customer/kelas-saya): progres belajar, lanjutkan materi
-- [Paket & langganan](/mcb-docs/customer/paket): status, ganti paket, berhenti, pembayaran; nama paket diatur client
-- [Tukar kode](/mcb-docs/customer/tukar-kode): kode akses paket atau diskon
-- [Produk](/mcb-docs/customer/produk): katalog dan detail produk fisik
-- [Keranjang](/mcb-docs/customer/keranjang)
-- [Pembayaran](/mcb-docs/customer/pembayaran): alamat, kurir, pembayaran, promo; total dari server
-- [Pesanan](/mcb-docs/customer/pesanan): riwayat, detail, tracking
-- [Beranda](/mcb-docs/customer/beranda)
-- [Artikel](/mcb-docs/customer/artikel)
+## Akun
+- [Masuk & daftar](/mcb-docs/akun/masuk): customer hanya Google, satu tombol masuk dan daftar, berbentuk modal
+- [Profil](/mcb-docs/akun/profil): ubah foto, nama, nama tampilan, WhatsApp
+- [Masuk admin](/mcb-docs/akun/admin-masuk): portal admin terpisah, email + kata sandi
+
+## Kelas
+- [Katalog kelas](/mcb-docs/kelas/katalog): cari, filter paket, urutkan
+- [Detail modul](/mcb-docs/kelas/detail-modul): materi, preview gratis, materi terkunci sesuai paket
+- [Kelas saya](/mcb-docs/kelas/kelas-saya): progres belajar, lanjutkan materi
+- [Kelas (admin)](/mcb-docs/kelas/admin-kelas): USULAN. Kategori → Kelas → Materi; materi = video dan/atau teks + lampiran opsional
+
+## Langganan
+- [Paket & langganan](/mcb-docs/langganan/paket): status, ganti paket, berhenti, pembayaran
+
+## Toko
+- [Produk](/mcb-docs/toko/produk): katalog dan detail produk fisik
+- [Keranjang](/mcb-docs/toko/keranjang)
+- [Checkout](/mcb-docs/toko/checkout): alamat, kurir, pembayaran Midtrans, kode promo; total dari server
+- [Pesanan](/mcb-docs/toko/pesanan): riwayat, detail, tracking, ulasan
+- [Produk (admin)](/mcb-docs/toko/admin-produk): USULAN. Variasi maks 2 jenis, kombinasi maks 50, berat wajib untuk ongkir
+- [Pesanan (admin)](/mcb-docs/toko/admin-pesanan): USULAN. Alur Shopee: Perlu dikemas → Atur pengiriman → resi otomatis → label A6 → Dikirim/Selesai via webhook
+- [Kategori produk (admin)](/mcb-docs/toko/admin-kategori-produk): DRAFT
+- [Pengaturan toko (admin)](/mcb-docs/toko/admin-pengaturan-toko): DRAFT. Info toko, alamat asal kirim, kurir aktif, batas waktu bayar
+
+## Promo
+- [Voucher & kode](/mcb-docs/promo/voucher-saya): voucher hadiah milik member dan tukar kode
+- [Voucher (admin)](/mcb-docs/promo/admin-voucher): USULAN MVP. 2 jenis: Kode diskon (produk toko atau paket, nominal/persen, 1x per member) dan Voucher hadiah (otomatis setelah pesanan produk pemicu Selesai, gratis paket, terikat akun)
 
 ## Panduan
 - [Cara pakai](/mcb-docs/panduan/cara-pakai): arti status, cara baca diagram
 
 ## Catatan untuk AI
-- Sumber kebenaran logika: file .md di folder docs/
-- Diagram: file .drawio (XML) di docs/public/diagram/ (masuk-google.drawio, login-admin.drawio, kelas-admin.drawio)
+- Sumber kebenaran logika: file .md di folder modul dalam docs/
+- Diagram: file .drawio (XML) di docs/public/diagram/
 - Status Usulan = desain baru dari designer, minta masukan dev sebelum dikoding; Draft = belum boleh dikoding; Review = siap dicek; Final = siap dikoding
-- Login: customer hanya Google (tanpa email + kata sandi). Admin: email + kata sandi di portal terpisah
+- Login: customer hanya Google. Admin: email + kata sandi di portal terpisah
 - Nama tabel dan field masih usulan sampai dicocokkan dengan database asli

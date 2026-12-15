@@ -8,10 +8,31 @@ title: Ringkasan
 
 <div class="stats">
   <div class="stat"><b>4</b><span>Role</span></div>
-  <div class="stat"><b>5</b><span>Modul</span></div>
+  <div class="stat"><b>6</b><span>Modul</span></div>
   <div class="stat"><b>14</b><span>Halaman fitur</span></div>
   <div class="stat"><b>2</b><span>Design system</span></div>
 </div>
+
+## Modul
+
+Fitur dikelompokkan per urusan bisnis. Desain dan dokumentasi mengikuti pembagian yang sama: tiap modul punya folder sendiri (`konten/`, `akun/`, `kelas/`, `langganan/`, `toko/`, `promo/`), halaman admin diberi awalan `admin-`.
+
+| Modul | Customer | Admin | Status |
+|---|---|---|---|
+| **Konten** | [Beranda](/konten/beranda), [artikel](/konten/artikel) | Artikel, kontak | Sudah ada |
+| **Akun** | [Masuk Google](/akun/masuk), [profil](/akun/profil) | [Masuk admin](/akun/admin-masuk) | Sudah ada |
+| **Kelas** | [Katalog kelas](/kelas/katalog), [detail modul](/kelas/detail-modul), [kelas saya](/kelas/kelas-saya) | [Kelas](/kelas/admin-kelas), kategori kelas, author, video | Redesign |
+| **Langganan** | [Paket, bayar, ganti / berhenti](/langganan/paket) | Paket, transaksi langganan, member | Redesign |
+| **Toko** | [Produk](/toko/produk), [keranjang](/toko/keranjang), [checkout](/toko/checkout), [pesanan](/toko/pesanan) | [Produk](/toko/admin-produk), [pesanan](/toko/admin-pesanan), [kategori produk](/toko/admin-kategori-produk), [pengaturan toko](/toko/admin-pengaturan-toko) | <Badge type="warning" text="Review" /> |
+| **Promo** | [Voucher & kode](/promo/voucher-saya), pasang voucher di keranjang / checkout / bayar paket | [Voucher](/promo/admin-voucher) | <Badge type="warning" text="Review" /> |
+
+::: info Kenapa Promo modul sendiri
+Voucher dipakai oleh Toko (produk) dan Langganan (paket). Aturannya diatur dari satu tempat supaya tidak dobel.
+:::
+
+::: info Kelas dan Langganan dipisah
+Kelas mengurus isi (materi). Langganan mengurus uang dan akses. Transaksi langganan dan pesanan toko juga terpisah.
+:::
 
 ## Mulai dari sini
 
@@ -21,12 +42,12 @@ title: Ringkasan
     <span class="card__title">Hak akses</span>
     <span class="card__desc">Siapa bisa memakai fitur apa.</span>
   </a>
-  <a class="card" href="/mcb-docs/customer/masuk">
+  <a class="card" href="/mcb-docs/akun/masuk">
     <span class="card__icon"><Icon name="lock" :size="20" /></span>
     <span class="card__title">Masuk & daftar</span>
     <span class="card__desc">Customer pakai Google, admin pakai email di portal terpisah.</span>
   </a>
-  <a class="card" href="/mcb-docs/customer/paket">
+  <a class="card" href="/mcb-docs/langganan/paket">
     <span class="card__icon"><Icon name="package" :size="20" /></span>
     <span class="card__title">Paket & langganan</span>
     <span class="card__desc">Status, ganti paket, bayar, dan berhenti langganan.</span>
@@ -64,13 +85,13 @@ Langganan kelas dan pembelian produk fisik adalah dua transaksi berbeda. Satu ke
 
 | Hal | Tempat |
 |---|---|
-| Desain customer (landing + akun) | FigCraft `mcb-new` · design system **MCB** (gelap, aksen kuning) |
-| Desain admin | FigCraft `mcb-admin` · design system **Preline** (terang, aksen biru) |
+| Desain customer (semua modul) | FigCraft `mcb-customer` · design system **MCB** (gelap, aksen kuning). Page dikelompokkan per modul |
+| Desain admin | FigCraft, **satu file per modul** biar ringan: `mcb-admin-umum` (Dashboard + komponen sidebar, sumber utama), `mcb-admin-akun` (Login), `mcb-admin-kelas`, `mcb-admin-langganan` (Paket, Transaksi, Member), `mcb-admin-toko`, `mcb-admin-promo`, `mcb-admin-konten` · design system **Preline** (terang, aksen biru) |
 | Alur, state, redirect, edge case | Dokumentasi ini |
 | Keputusan & tugas | Notulen dan board PM |
 
 ::: warning Keputusan terbaru
-Customer masuk dan daftar **hanya dengan Google**. Admin masuk lewat portal terpisah dengan email + kata sandi. Detail di [Masuk & daftar](/customer/masuk) dan [Masuk admin](/admin/masuk).
+Customer masuk dan daftar **hanya dengan Google**. Admin masuk lewat portal terpisah dengan email + kata sandi. Detail di [Masuk & daftar](/akun/masuk) dan [Masuk admin](/akun/admin-masuk).
 :::
 
 ## Arti status
