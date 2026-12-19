@@ -31,7 +31,7 @@ Pilihan kurir: JNE, SAP Express, J&T Express, SiCepat, IDExpress, Ninja Xpress, 
 | Isian | Aturan |
 |---|---|
 | **Aktifkan mode libur** | Toggle. Tetap aktif sampai admin mematikannya sendiri |
-| **Pesan untuk pembeli** | Textarea, opsional, selalu tampil. Muncul sebagai banner di halaman Produk pembeli |
+| **Pesan untuk pembeli** | Textarea, opsional, selalu tampil. Muncul sebagai banner kuning di halaman toko pembeli: Daftar produk, Detail produk, Keranjang ([lihat contoh](/toko/produk#toko-libur)) |
 
 Saat aktif:
 - Pembeli tidak bisa beli atau checkout.

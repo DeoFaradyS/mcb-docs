@@ -2,12 +2,105 @@
 
 <p class="lead">Catatan setiap ada update di dokumentasi. Terbaru di atas.</p>
 
+## 19 Desember 2026
+
+<div class="upd">
+
+- **Sidebar admin Toko & Konten** <Badge type="warning" text="Berubah" />  
+  Sidebar di file `mcb-admin-toko` dan `mcb-admin-konten` disamakan dengan modul lain: ada menu **Mentor**, Kelas berisi Kelas + Kategori (Video dan Author dihapus), Konten berisi Artikel, Kategori, Banner. Screenshot Produk, Pesanan, Kategori produk, Pengaturan toko, Artikel, Kategori artikel, dan Banner diperbarui.
+- **Langganan (admin)** <Badge type="tip" text="Ready to dev" />  
+  Semua halaman admin Langganan ([Paket](/langganan/admin-paket), [Transaksi](/langganan/admin-transaksi), [Member](/langganan/admin-member)) sudah **Ready to dev**.
+- **[Member (admin)](/langganan/admin-member)** <Badge type="tip" text="Baru" />  
+  Halaman Member didesain ulang. 3 card ringkasan (Total member, Langganan aktif, Akun nonaktif), cari + filter Status / Paket, tombol pilih tanggal (tanggal bergabung) + Export CSV / PDF di kanan atas, tabel No, Nama, Paket, Berlaku sampai, Status (Aktif / Nonaktif). Halaman detail member 1 kolom: Informasi akun (paket, masa aktif, bergabung, terakhir aktif), riwayat transaksi, progres kelas. **Nonaktifkan / Aktifkan akun** dengan modal dan tombol Preline. Admin tidak bisa memberi atau mengubah paket member. Activity diagram ditambahkan. Desain lama (card placeholder, tombol Ubah Paket di tabel) dihapus.
+- **[Transaksi (admin)](/langganan/admin-transaksi)** <Badge type="tip" text="Ready to dev" />  
+  Status jadi **Ready to dev**.
+- **[Transaksi (admin)](/langganan/admin-transaksi)** <Badge type="tip" text="Baru" />  
+  Halaman Transaksi didesain ulang: riwayat pembelian paket oleh member. Card ringkasan polos tanpa ikon (Pendapatan, Transaksi berhasil). Di kanan atas: tombol pilih tanggal (pilihan cepat + kalender rentang, tanggal masa depan tidak bisa dipilih) dan tombol Export (CSV / PDF). Cari + filter Status / Paket (dropdown Preline), tabel dengan Tanggal di kiri tanpa email member dan status Berhasil / Menunggu / Gagal / Kedaluwarsa, dan modal detail (Metode, rincian harga + voucher, Cetak invoice untuk transaksi Berhasil). Tampilan Invoice PDF, Export PDF, dan Export CSV ditambahkan, plus activity diagram. Admin hanya melihat. Desain lama (card placeholder) dihapus.
+
+- **[Paket (admin)](/langganan/admin-paket)** <Badge type="tip" text="Ready to dev" />  
+  Status jadi **Ready to dev**. Dokumentasi dirapikan mengikuti gaya Kelas dan Mentor. Activity diagram baru: tambah / edit paket, pilih paket rekomendasi, hapus paket.
+- **[Kategori kelas](/kelas/admin-kategori-kelas), [Mentor](/mentor/admin-mentor)** <Badge type="tip" text="Baru" />  
+  Activity diagram ditambahkan: tambah / edit dan hapus (termasuk kasus masih dipakai).
+- **Bagian "Untuk dev" dihapus** <Badge type="danger" text="Hapus" />  
+  Dari halaman [Kelas](/kelas/admin-kelas), [Paket](/langganan/admin-paket), dan [Artikel](/konten/admin-artikel). Catatan teknis (nama tabel, scheduler) dibuang. Yang berupa aturan dipindah ke Edge case / Aturan langganan.
+- **[Paket (admin)](/langganan/admin-paket)** <Badge type="warning" text="Ubah" />  
+  **Akses kelas per paket:** card baru Akses kelas, pilih **Semua kelas** atau **Pilih kelas** (cari + centang kelas). Tabel daftar dapat kolom Akses. **Paket rekomendasi:** dipilih lewat select di toolbar Daftar paket (maks. 1, bisa Tidak ada), badge dikunci "Rekomendasi". State baru 1.3 Pilih paket rekomendasi (dropdown Preline). **Aturan langganan:** prabayar tanpa cancel, ganti paket = beli baru (masa aktif mulai ulang, sisa hangus), paket Selamanya tidak bisa ganti. Komponen dirapikan ke Preline: switch, checkbox, ikon seret & hapus, link Tambah benefit. Card kanan tetap **Status**: switch Tampil bergaya Kategori artikel (label kiri, switch kanan). Garis input yang terpotong di baris benefit dan Harga diperbaiki. Sidebar Paket: menu Video dan Author dihapus, Mentor ditambahkan.
+
+- **[Pola card form admin](/pengenalan/design-system#card-form)** <Badge type="warning" text="Ubah" />  
+  Semua card di form admin sekarang sama dengan Toko (card Preline dengan header): judul card di header (16 px, tebal) dengan garis bawah, isian di body. Diterapkan di form Kelas + modal materi, form Artikel (card Informasi artikel, Gambar sampul, Status), dan form Paket (Informasi paket, Status). Judul card pakai kata lengkap: Informasi kelas, Informasi artikel, Informasi paket. Label di atas isian pertama yang dobel dengan judul card dihapus.
+
+- **[Kelas (admin)](/kelas/admin-kelas)** <Badge type="tip" text="Ready to dev" />  
+  Status jadi **Ready to dev**. Dokumentasi dirapikan: bagian Daftar kelas, Form kelas (tabel isian), Materi, dan Untuk dev. Keputusan: 1 kelas = 1 mentor, preview gratis boleh lebih dari 1 materi tanpa batas. Akses per paket dan lampiran preview menyusul di modul Paket.
+- **[Mentor](/mentor/admin-mentor), [Kategori kelas](/kelas/admin-kategori-kelas)** <Badge type="warning" text="Ubah" />  
+  Teks dokumentasi dirapikan (lebih singkat, pesan error jadi tabel sendiri). State **Tidak ada hasil** ditambahkan di kedua halaman.
+- **[Tidak ada hasil (pola umum admin)](/pengenalan/design-system#tidak-ada-hasil)** <Badge type="tip" text="Baru" />  
+  Satu desain untuk semua tabel admin saat cari / filter tidak ketemu: ikon search-x, "Tidak ada hasil", "Coba kata kunci lain atau hapus filter.", tombol Hapus filter. Dua varian: **ada filter** (tombol Hapus filter) dan **cari saja** ("Coba kata kunci lain.", tombol Hapus pencarian). Frame-nya sudah ditambahkan di Kelas, Kategori kelas, Mentor, Artikel, Kategori artikel, dan Kategori produk. Produk, Pesanan, Paket, dan Voucher menyusul saat dibahas.
+- **[Pilih jadwal (Artikel & Kelas)](/konten/admin-artikel#pilih-jadwal)** <Badge type="warning" text="Ubah" />  
+  Isian Tanggal & jam terbit di Artikel dan Kelas sekarang sama: satu isian berikon kalender ("19 Des 2026, 12:00 WIB"). Klik isian membuka datepicker Preline: bulan dengan panah ‹ ›, kalender, pilih jam & menit, tombol Batal / Terapkan. State baru **Pilih jadwal** di kedua halaman.
+- **[Kelas (admin)](/kelas/admin-kelas#state)** <Badge type="tip" text="Baru" />  
+  State lengkap, disusun 4 section: Daftar kelas (+ Belum ada kelas), Tambah & edit kelas (+ Error isian, Edit kelas dengan badge status), Materi (+ Hapus materi), Hapus kelas (konfirmasi, peringatan kalau kelas sedang dipelajari member, toast Berhasil). Tabel Pesan error dan redirect ditambahkan.
+- **[Hapus kelas](/kelas/admin-kelas#edge-case)** <Badge type="warning" text="Ubah" />  
+  Kelas yang sedang dipelajari member **tetap bisa dihapus**, karena kelas diakses lewat langganan (bukan dibeli per kelas). Modal menampilkan jumlah member, peringatan progres ikut hilang, dan saran ubah ke Draft. Tombol: Batal / Hapus tetap. Dev pakai soft delete.
+- **[Kategori kelas jadi opsional](/kelas/admin-kategori-kelas)** <Badge type="warning" text="Ubah" />  
+  Bintang di isian Kategori form Kelas dihapus. Kelas tanpa kategori hanya muncul di filter "Semua". Kategori yang masih dipakai sekarang **bisa dihapus**, kelasnya jadi Tanpa kategori (state "Hapus ditolak" diganti konfirmasi). State Error isian Kelas sekarang contohnya Judul, Mentor, dan Thumbnail.
+- **[Kelas (admin): rapikan](/kelas/admin-kelas)** <Badge type="warning" text="Ubah" />  
+  Tabel daftar: kolom **Tanggal terbit**, contoh baris Terjadwal (badge biru), thumbnail bergambar, kategori kosong = —. Toolbar editor Teks di modal materi pakai ikon, sama dengan Artikel. State baru materi: Error isian, Upload video (progress), Upload gagal, Edit materi. Simpan materi tetap aktif dan menampilkan error kalau video & teks kosong. Halaman FigCraft "Kelas (usulan)" jadi "Kelas". Form Tambah kelas sekarang kosong (placeholder + "Belum ada materi"), versi terisi ada di Edit kelas. Activity diagram Kelas diperbarui: tanpa Tingkat, ada alur materi, upload video, Terjadwal (scheduler), dan hapus dengan peringatan.
+- **[Keputusan Kelas](/kelas/admin-kelas#keputusan-terbuka)** <Badge type="tip" text="Baru" />  
+  Materi boleh video atau teks salah satu. Progres pakai centang per materi. Video diunggah ke server MCB sendiri (MP4, maks. 500 MB).
+
+</div>
+
+## 18 Desember 2026
+
+<div class="upd">
+
+- **[Kelas (admin)](/kelas/admin-kelas)** <Badge type="warning" text="Ubah" />  
+  Kategori + Mentor pindah ke bawah Judul (sebelum Deskripsi), sama dengan form Artikel. Thumbnail pakai dropzone Preline. Status kelas ditambah **Terjadwal** (isian tanggal & jam, otomatis terbit). Modal materi: label "(opsional)" dihapus, lampiran maks. **5 file** per materi. Urutan materi bebas.
+- **Menu Video dihapus** <Badge type="danger" text="Hapus" />  
+  Menu *Kelas › Video* dihapus dari sidebar dan desain. Video cukup diunggah lewat materi di [form Kelas](/kelas/admin-kelas), jadi tidak ada dua tempat upload video. Grup Kelas sekarang: Kelas, Kategori.
+- **Menu kiri dokumentasi (Admin)** <Badge type="warning" text="Ubah" />  
+  Urutan grup Admin disamakan dengan sidebar aplikasi admin: Mentor, Kelas, Langganan, Toko, Promo, Konten. Mentor jadi satu link langsung (tanpa sub-menu). Semua halaman kategori cukup bernama **Kategori**, grupnya yang membedakan (Kelas / Toko / Konten).
+- **[Mentor](/mentor/admin-mentor)** <Badge type="tip" text="Baru" />  
+  Menu *Kelas › Author* diganti menu sendiri **Mentor** di bawah Dashboard, karena dipakai di Kelas (mentor) dan Artikel (author) dan harus diisi sebelum membuat kelas. Isian: foto, nama, Instagram / TikTok / YouTube, lewat modal (Role dihapus). Mentor yang masih dipakai tidak bisa dihapus. Sidebar di file Kelas sudah diperbarui; isian Author di [Artikel](/konten/admin-artikel) sekarang ambil dari Mentor. Status: **Ready to dev**.
+- **[Kategori kelas](/kelas/admin-kategori-kelas)** <Badge type="tip" text="Baru" />  
+  Desain lama diganti, sekarang sama persis dengan Kategori artikel dan Kategori produk: daftar dengan seret urutan, switch Tampil, modal tambah / edit, error, state kosong. Beda satu hal: kategori yang masih dipakai kelas **tidak bisa dihapus** (kelas wajib punya kategori). Status: **Ready to dev**.
+- **[Kelas (admin)](/kelas/admin-kelas)** <Badge type="warning" text="Ubah" />  
+  Isian dan filter **Tingkat** dihapus. Desain dirapikan ikut Preline dan pola Artikel: sidebar dan header baru tanpa ikon sisa template, kolom cari berikon, tombol + Tambah kelas berikon. Form: tombol kembali ‹ di judul, Kategori + Mentor sejajar, Status jadi radio card Draft / Terbit di kartu kanan bersama tombol Batal / Simpan draft, bintang wajib merah. Frame dikelompokkan per flow.
+- **[Paket (admin)](/langganan/admin-paket)** <Badge type="tip" text="Baru" />  
+  Desain admin Paket dirombak ikut Preline dan pola Kategori / Artikel: sidebar baru, toolbar cari + tombol di luar tabel, kolom Durasi, Harga, Member aktif, switch Tampil, urutan diseret. Form jadi halaman 2 kartu: Nama, Durasi (atau Berlaku selamanya), Harga, Benefit di kiri; info akses kelas, switch Tampil, tombol di kanan. Isian Akses modul dihapus (usulan: semua paket membuka semua kelas). State baru: Belum ada paket, Error isian, Hapus ditolak (paket masih dipakai member).
+- **[Artikel: chip kategori](/konten/artikel#daftar-artikel)** <Badge type="warning" text="Ubah" />  
+  Chip kategori selalu 1 baris yang bisa digeser ke samping, tidak turun ke baris berikutnya walau kategori banyak. Desktop: fade di kanan + tombol ›. HP: geser pakai jari. Berlaku juga di state Tidak ada hasil.
+- **[Kategori artikel](/konten/admin-kategori-artikel)** <Badge type="tip" text="Baru" />  
+  Menu baru Admin › Konten › Kategori artikel. Sama persis dengan Kategori produk: nama (maks. 30, unik), switch Tampil, urutan diseret, tambah / edit lewat modal, hapus tetap bisa (artikel jadi Tanpa kategori). Kategori artikel, produk, dan kelas dipisah per modul. Sidebar Konten di desain admin sekarang: Artikel, Kategori, Banner. Status: **Ready to dev**.
+- **Label sidebar "Kategori"** <Badge type="warning" text="Ubah" />  
+  Menu kategori di sidebar cukup ditulis "Kategori" di tiap grup (Kelas, Toko, Konten), seperti WordPress / WooCommerce. Judul halaman di header ikut sidebar, juga "Kategori".
+- **Modal admin ikut Preline** <Badge type="warning" text="Ubah" />  
+  Semua modal admin disamakan dengan modal Preline: lebar 570 px, header bergaris bawah dengan judul 18 px dan tombol ✕, footer bergaris atas, tombol hapus merah. Berlaku di Kategori artikel, [Kategori produk](/toko/admin-kategori-produk), [Produk](/toko/admin-produk) (hapus, hapus ditolak, atur stok), dan [Pesanan](/toko/admin-pesanan) (atur pengiriman). Tombol tambah di Kategori artikel pakai ikon + dan kolom cari pakai ikon kaca pembesar.
+- **[Banner (admin)](/konten/admin-banner)** <Badge type="tip" text="Baru" />  
+  Menu baru Admin › Konten › Banner untuk slide gambar di Beranda. Isian cuma gambar (wajib) dan link tujuan. Banner baru langsung tampil, disembunyikan lewat switch Tampil di daftar. Urutan diseret lewat ⋮⋮, maks. 5. Modal dan error mengikuti Preline. Banner di [Beranda](/konten/beranda) sekarang diatur dari menu ini, bukan dari kode. Status: **Ready to dev**.
+- **[Profil](/akun/profil#isian)** <Badge type="warning" text="Ubah" />  
+  Isian Nama tampilan dihapus, cukup Nama lengkap (otomatis dari Google, boleh diubah). Navbar menampilkan kata pertama nama lengkap. Penanda isian wajib pakai bintang *, bukan label "(opsional)". Isian nomor diberi label "Nomor telepon" (ikut Shopee) dan jadi opsional karena Google tidak memberi nomor telepon. Nomor wajib di form alamat saat checkout, terisi otomatis dari Profil kalau ada ([Checkout](/toko/checkout#alamat) ikut diperbarui). Field Email dibuat lebih jelas disabled. Nomor telepon pakai awalan tetap +62 (Indonesia saja), disimpan sebagai 62812…, berlaku juga di form alamat Checkout. Status: **Ready to dev**.
+- **[Artikel (admin)](/konten/admin-artikel)** <Badge type="tip" text="Baru" />  
+  Halaman dokumentasi baru di Admin › Konten: daftar, isian wajib, pesan error, state, dan activity diagram. Toggle Akses Publik dihapus dari desain admin (tabel dan form) karena semua artikel gratis. Judul form edit dibetulkan jadi "Edit Artikel". Desain dirapikan seperti Banner: 7 state dalam 1 section (frame dobel dihapus), ikon sisa template dihapus, teks upload bahasa Indonesia, aksi tabel cuma teks Edit / Hapus, modal hapus gaya Preline. State baru: Error isian dan Belum ada artikel. Form ditata ulang ala CMS: Judul, Kategori + Author, dan Konten (editor tinggi) di kiri; Gambar sampul dan Status (dekat tombol simpan) di kanan. Field baru **Status** berupa radio: Draft (default), Terbit, Terjadwal. Terjadwal punya isian tanggal & jam dan otomatis jadi Terbit saat waktunya tiba. Tabel punya kolom Tanggal terbit dan badge Status; form Edit menampilkan badge status di judul. State baru: Terjadwal. Kategori jadi opsional (kosong = Tanpa kategori, tampil di chip Semua). Bintang isian wajib di form admin Konten (Artikel, Kategori, Banner) sekarang merah. Status: **Ready to dev** (sumber data Author masih keputusan terbuka).
+- **[Navbar saat scroll](/konten/beranda#navbar-saat-scroll)** <Badge type="tip" text="Baru" />  
+  Navbar sticky di semua halaman customer. Mobile: sembunyi saat scroll ke bawah, muncul saat scroll ke atas. Latar hitam 80% + blur saat di-scroll. 2 state baru di desain. Aturan geser banner (panah, geser jari, klik titik) juga ditambahkan.
+- **[Beranda](/konten/beranda)** <Badge type="warning" text="Ubah" />  
+  Section Artikel terbaru disamakan dengan modul Artikel. Dokumentasi dilengkapi: isi per section dan sumber datanya, state Desktop / Tablet / Mobile, activity diagram, redirect, dan edge case. FAQ dan footer ditulis langsung di kode. Banner diatur dari [Banner (admin)](/konten/admin-banner). Badge role jadi Publik. Status: **Ready to dev**.
+- **[Produk: toko libur](/toko/produk#toko-libur)** <Badge type="tip" text="Baru" />  
+  Banner kuning di atas navbar saat mode libur aktif, isinya Pesan untuk pembeli dari admin. Hanya di halaman toko (Daftar produk, Detail produk, Keranjang). Tombol Tambah ke keranjang dan Beli sekarang nonaktif. 2 state baru di desain.
+
+</div>
+
 ## 15 Desember 2026
 
 <div class="upd">
 
+- **[Profil](/akun/profil)** <Badge type="warning" text="Ubah" />  
+  Tabel isian wajib / opsional, state Error isian, pesan error per field, dan activity diagram. Email jadi field disabled (ikut Google). Bagian Kata sandi dihapus karena masuk hanya lewat Google.
+- **Tampilan dokumentasi** <Badge type="warning" text="Ubah" />  
+  Font dan warna mengikuti dokumentasi Tailwind CSS: Inter untuk teks, IBM Plex Mono untuk kode dan label kecil, warna abu-abu Tailwind, isi 16 px dengan jarak baris lega. Link di dalam teks pakai garis bawah biru. Badge teks Ready / Design di menu kiri diganti ikon Lucide: **code** hijau = Ready to dev, **pen-tool** kuning = masih desain (arti ikon ada di [Cara pakai](/panduan/cara-pakai#arti-ikon-di-menu-kiri)).
 - **[Detail artikel](/konten/artikel)** <Badge type="tip" text="Baru" />  
-  Desain halaman baca artikel, disamakan dengan admin Artikel: isi hanya pakai format yang ada di editor admin, author tampil di meta, kategori di customer pakai nama kategori admin. Semua artikel gratis, tidak ada artikel khusus member. Tanpa breadcrumb (detail pakai tombol "Kembali ke Artikel") dan tanpa tombol bagikan. Tambah activity diagram dan 3 state: Belum ada artikel, Tidak ada hasil, Artikel tidak ditemukan. Badge role jadi Publik.
+  Desain halaman baca artikel, disamakan dengan admin Artikel: isi hanya pakai format yang ada di editor admin, author tampil di meta, kategori di customer pakai nama kategori admin. Semua artikel gratis, tidak ada artikel khusus member. Tanpa breadcrumb (detail pakai tombol "Kembali ke Artikel") dan tanpa tombol bagikan. Tambah activity diagram dan 3 state: Belum ada artikel, Tidak ada hasil, Artikel tidak ditemukan. Badge role jadi Publik. Status: **Ready to dev**.
 - **[Pengaturan toko](/toko/admin-pengaturan-toko)** <Badge type="warning" text="Ubah" />  
   Alamat lengkap jadi textarea, kode pos pindah ke baris wilayah (tetap wajib). Mode libur: toggle di atas field pesan, field pesan selalu tampil, mati manual. State error baru (field merah + pesan).
 - **[Kategori produk](/toko/admin-kategori-produk#edge-case)** <Badge type="tip" text="Baru" />  

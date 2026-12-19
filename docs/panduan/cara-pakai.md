@@ -9,14 +9,14 @@
 5. Mau coba prototype: klik **Unduh file FigCraft** di atas halaman, buka di FigCraft, lalu tekan **Present** dan pilih flow-nya.
 6. Ada yang tidak jelas? Tanya designer, jangan ditebak.
 
-## Arti status
+## Arti ikon di menu kiri
 
-| Status | Arti |
+| Ikon | Arti |
 |---|---|
-| <Badge type="info" text="Usulan" /> | Ide desain baru, minta masukan dev |
-| <Badge type="info" text="Draft" /> | Masih dibahas, jangan dikoding |
-| <Badge type="warning" text="Review" /> | Siap dicek dev |
-| <Badge type="tip" text="Final" /> | Siap dikoding |
+| <span class="sb-badge sb-ready" title="Ready to dev"></span> | Ready to dev: desain final, siap dikoding |
+| <span class="sb-badge sb-design" title="Masih desain"></span> | Masih desain: jangan dikoding dulu |
+
+Arahkan kursor ke ikon untuk melihat statusnya.
 
 ## Cara baca diagram
 

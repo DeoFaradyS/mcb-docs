@@ -22,7 +22,7 @@ Fitur dikelompokkan per urusan bisnis. Desain dan dokumentasi mengikuti pembagia
 | **Konten** | [Beranda](/konten/beranda), [artikel](/konten/artikel) | Artikel, kontak |
 | **Akun** | [Masuk Google](/akun/masuk), [profil](/akun/profil) | [Masuk admin](/akun/admin-masuk) |
 | **Kelas** | [Katalog kelas](/kelas/katalog), [detail modul](/kelas/detail-modul), [kelas saya](/kelas/kelas-saya) | [Kelas](/kelas/admin-kelas), kategori kelas, author, video |
-| **Langganan** | [Paket, bayar, ganti / berhenti](/langganan/paket) | Paket, transaksi langganan, member |
+| **Langganan** | [Paket, bayar, ganti / berhenti](/langganan/paket) | [Paket](/langganan/admin-paket), [transaksi](/langganan/admin-transaksi), [member](/langganan/admin-member) |
 | **Toko** | [Produk](/toko/produk), [keranjang](/toko/keranjang), [checkout](/toko/checkout), [pesanan](/toko/pesanan) | [Produk](/toko/admin-produk), [pesanan](/toko/admin-pesanan), [kategori produk](/toko/admin-kategori-produk), [pengaturan toko](/toko/admin-pengaturan-toko) |
 | **Promo** | [Voucher & kode](/promo/voucher-saya), pasang voucher di keranjang / checkout / bayar paket | [Voucher](/promo/admin-voucher) |
 

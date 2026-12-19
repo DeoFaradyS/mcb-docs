@@ -1,8 +1,8 @@
-# Kategori produk
+# Kategori
 
 <FeatureMeta :role="['Admin']" ds="Preline" file="/files/mcb-admin-toko.figcraft" />
 
-<p class="lead">Admin mengelompokkan produk toko ke dalam kategori (mis. Sarung jempol, Mousepad, Merch).</p>
+<p class="lead">Admin › Toko › Kategori. Admin mengelompokkan produk toko ke dalam kategori (mis. Sarung jempol, Mousepad, Merch).</p>
 
 ## Isi kategori
 

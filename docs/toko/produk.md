@@ -41,6 +41,19 @@ Detail produk tidak punya tabel spesifikasi, karena admin tidak punya isian itu.
 | Belum ada ulasan | Bagian ulasan diganti teks "Belum ada ulasan" |
 | Sumber ulasan | Dari pembeli lewat [Beri ulasan](/toko/pesanan#beri-ulasan) di pesanan Selesai |
 
+## Toko libur
+
+Muncul saat admin menyalakan **Mode libur** di [Pengaturan toko](/toko/admin-pengaturan-toko#mode-libur).
+
+| Bagian | Aturan |
+|---|---|
+| Banner libur | Bar kuning (#F0B100) di atas navbar, teks gelap, tanpa tombol tutup |
+| Isi banner | Teks **Pesan untuk pembeli** dari admin. Kalau kosong: "Toko sedang libur" |
+| Muncul di | Daftar produk, Detail produk, Keranjang. **Tidak** di Beranda, Kelas, Langganan, Artikel |
+| Katalog | Produk tetap tampil dan bisa dibuka |
+| Detail produk | Tombol **Tambah ke keranjang** dan **Beli sekarang** nonaktif. Info di bawah tombol: "Toko sedang libur. Produk bisa dibeli lagi setelah toko buka." |
+| Hilang | Otomatis saat admin mematikan mode libur |
+
 ## Activity diagram
 
 <DrawioViewer src="/diagram/produk-customer.drawio" />
@@ -53,6 +66,8 @@ Detail produk tidak punya tabel spesifikasi, karena admin tidak punya isian itu.
   <StateCard name="Filter & urutkan" when="Pilih kategori, harga, atau urutan" img="/screens/produk-filter.png" />
   <StateCard name="Hasil kosong" when="Cari / filter tidak ketemu" img="/screens/produk-kosong.png" />
   <StateCard name="Ditambahkan ke keranjang" when="Klik Tambah ke keranjang (sudah masuk)" img="/screens/produk-ditambahkan.png" />
+  <StateCard name="Daftar saat toko libur" when="Mode libur aktif" img="/screens/produk-libur.png" />
+  <StateCard name="Detail saat toko libur" when="Mode libur aktif, tombol beli nonaktif" img="/screens/produk-detail-libur.png" />
 </StateGrid>
 
 ## Halaman & redirect
@@ -69,3 +84,4 @@ Detail produk tidak punya tabel spesifikasi, karena admin tidak punya isian itu.
 |---|---|
 | Varian habis | Tombol beli nonaktif |
 | Semua varian habis | Badge Habis di kartu katalog |
+| Toko libur, produk sudah ada di keranjang | Tetap di keranjang, checkout ditutup sampai toko buka |

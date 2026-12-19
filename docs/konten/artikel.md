@@ -30,7 +30,7 @@ Subjudul di isi artikel ditulis dengan teks tebal, karena editor admin tidak pun
 | Bagian | Aturan |
 |---|---|
 | Header | Judul "Artikel", deskripsi singkat, dan kolom cari. Tanpa breadcrumb |
-| Chip kategori | Semua + kategori dari admin |
+| Chip kategori | Semua + kategori dari admin, urut sesuai admin. Selalu **1 baris** yang bisa digeser ke samping (seperti YouTube) |
 | Urutkan | Default Terbaru |
 | Kartu | Gambar, badge kategori, judul, tanggal dan waktu baca |
 
@@ -78,4 +78,6 @@ Kolom isi dibuat sempit (720 px) supaya enak dibaca.
 | Artikel tidak ditemukan / sudah dihapus | State Artikel tidak ditemukan dengan tombol Kembali ke Artikel dan 3 artikel terbaru di bawahnya |
 | Kategori belum punya artikel | Chip kategori tidak ditampilkan |
 | Kategori hanya punya 1 artikel | Artikel lainnya diisi artikel terbaru dari semua kategori |
-| Nama kategori panjang | Chip dan badge tetap satu baris, chip turun ke baris berikutnya kalau tidak muat |
+| Kategori banyak (tidak muat 1 baris) | Chip tetap 1 baris, sisanya digeser. **Desktop:** fade di kanan + tombol › untuk geser; tombol ‹ muncul setelah digeser. **HP:** geser pakai jari, tanpa tombol |
+| Chip terpilih ada di luar layar | Baris chip otomatis digeser sampai chip itu terlihat |
+| Nama kategori panjang | Chip dan badge tetap satu baris, tidak terpotong |

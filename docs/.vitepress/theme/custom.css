@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400..700&display=swap");
+
 /*
   Gaya ala dokumentasi Tailwind / Filament.
   Kontras dibuat nyaman: judul gelap, isi teks sedikit lebih lembut,
@@ -530,3 +532,103 @@
 /* Badge status sidebar: titik warna + teks pendek */
 .sb-badge { display: inline-flex; align-items: center; gap: 4px; padding: 0 6px 0 5px; }
 .sb-badge::before { content: ''; width: 6px; height: 6px; border-radius: 999px; background: currentColor; }
+
+/* ===== Tipografi & warna ala tailwindcss.com =====
+   Inter untuk teks, IBM Plex Mono untuk kode & label kecil.
+   Palet gray Tailwind v4, isi 16/28 px. */
+:root {
+  --vp-font-family-base: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --vp-font-family-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --vp-c-text-1: #030712;  /* gray-950 */
+  --vp-c-text-2: #4a5565;  /* gray-600 */
+  --vp-c-text-3: #6a7282;  /* gray-500 */
+  --mcb-body: #364153;     /* gray-700 */
+  --mcb-strong: #030712;
+  --vp-c-divider: #e5e7eb; /* gray-200 */
+  --mcb-line: #e5e7eb;
+  --vp-c-bg-alt: #f9fafb;  /* gray-50 */
+  --vp-c-bg-soft: #f3f4f6; /* gray-100 */
+  --vp-code-color: #030712;
+  --vp-code-bg: #f3f4f6;
+}
+.dark {
+  --vp-c-bg: #030712;      /* gray-950 */
+  --vp-c-bg-alt: #030712;
+  --vp-c-bg-soft: #101828; /* gray-900 */
+  --vp-sidebar-bg-color: #030712;
+  --vp-c-text-1: #ffffff;
+  --vp-c-text-2: #99a1af;  /* gray-400 */
+  --vp-c-text-3: #6a7282;
+  --mcb-body: #d1d5dc;     /* gray-300 */
+  --mcb-strong: #ffffff;
+  --vp-c-divider: rgba(255,255,255,.1);
+  --mcb-line: rgba(255,255,255,.1);
+  --vp-c-gutter: #030712;
+  --vp-code-color: #ffffff;
+  --vp-code-bg: #101828;
+}
+body, .VPContent, .VPSidebar, .VPNav {
+  font-family: var(--vp-font-family-base);
+  font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Judul */
+.vp-doc h1 { font-size: 36px; line-height: 40px; font-weight: 500; letter-spacing: -0.025em; color: var(--vp-c-text-1); }
+.vp-doc h2 { margin-top: 56px; font-size: 20px; line-height: 28px; font-weight: 600; letter-spacing: -0.025em; color: var(--vp-c-text-1); }
+.vp-doc h3 { margin-top: 36px; font-size: 16px; line-height: 24px; font-weight: 600; letter-spacing: -0.01em; color: var(--vp-c-text-1); }
+.vp-doc p.lead { margin-top: 12px; font-size: 18px; line-height: 28px; color: var(--vp-c-text-2); }
+
+/* Isi */
+.vp-doc p, .vp-doc li { font-size: 16px; line-height: 28px; color: var(--mcb-body); }
+.vp-doc strong { font-weight: 600; color: var(--mcb-strong); }
+.vp-doc a {
+  font-weight: 600; color: var(--vp-c-text-1);
+  border-bottom: 0; text-decoration: underline;
+  text-decoration-color: #38bdf8; text-decoration-thickness: 1px; text-underline-offset: 3px;
+}
+.vp-doc a:hover { text-decoration-thickness: 2px; }
+
+/* Kode */
+.vp-doc :not(pre) > code {
+  font-family: var(--vp-font-family-mono); font-size: 14px; font-weight: 500;
+  padding: 1px 6px; border-radius: 6px; color: var(--vp-code-color); background: var(--vp-code-bg);
+}
+.vp-doc div[class*='language-'] code { font-family: var(--vp-font-family-mono); font-size: 14px; line-height: 24px; }
+
+/* Tabel */
+.vp-doc table { font-size: 14px; }
+.vp-doc th { font-family: var(--vp-font-family-base); font-size: 14px; font-weight: 600; color: var(--vp-c-text-1); }
+.vp-doc td { font-size: 14px; line-height: 24px; color: var(--mcb-body); }
+.vp-doc td:first-child { color: var(--vp-c-text-1); font-weight: 500; }
+
+/* Sidebar & outline */
+.VPSidebarItem.level-1 > .item .text { font-size: 14px; color: var(--vp-c-text-2); }
+.VPSidebarItem.level-1 > .item:hover .text { color: var(--vp-c-text-1); }
+.VPSidebarItem.level-1.is-active > .item .text { color: var(--vp-c-text-1) !important; font-weight: 600 !important; }
+.VPDocAsideOutline .outline-title { font-family: var(--vp-font-family-mono); font-size: 12px; font-weight: 500; letter-spacing: .1em; }
+.VPDocAsideOutline .outline-link { font-size: 14px; }
+.VPDocAsideOutline .outline-link.active { color: var(--vp-c-text-1); font-weight: 600; }
+
+/* Link bergaya garis bawah hanya untuk link di dalam teks */
+.vp-doc a.header-anchor,
+.vp-doc .state a, .vp-doc .screen a, .vp-doc a.card, .vp-doc .card a,
+.vp-doc a.fmeta__badge, .vp-doc .fmeta a { text-decoration: none; font-weight: inherit; }
+.vp-doc .state figcaption a, .vp-doc .screen figcaption a { color: inherit; }
+
+
+/* ===== Badge status sidebar: ikon Lucide =====
+   Ready = code (siap dikoding), Design = pen-tool (masih didesain).
+   Teks status ada di title (muncul saat hover). */
+.sb-badge {
+  display: inline-flex !important; align-items: center; justify-content: center;
+  width: 20px; height: 20px; margin-left: 8px; padding: 0 !important;
+  border-radius: 6px; vertical-align: -3px; font-size: 0 !important;
+}
+.sb-badge::before {
+  content: ''; width: 12px; height: 12px; border-radius: 0 !important;
+  background: currentColor;
+  -webkit-mask: var(--sb-icon) center / contain no-repeat; mask: var(--sb-icon) center / contain no-repeat;
+}
+.sb-badge.sb-ready  { --sb-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.25%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpolyline%20points%3D%2216%2018%2022%2012%2016%206%22/%3E%3Cpolyline%20points%3D%228%206%202%2012%208%2018%22/%3E%3C/svg%3E"); }
+.sb-badge.sb-design { --sb-icon: url("data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2024%2024%22%20fill%3D%22none%22%20stroke%3D%22black%22%20stroke-width%3D%222.25%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M15.707%2021.293a1%201%200%200%201-1.414%200l-1.586-1.586a1%201%200%200%201%200-1.414l5.586-5.586a1%201%200%200%201%201.414%200l1.586%201.586a1%201%200%200%201%200%201.414z%22/%3E%3Cpath%20d%3D%22m18%2013-1.375-6.874a1%201%200%200%200-.746-.776L3.235%202.028a1%201%200%200%200-1.207%201.207L5.35%2015.879a1%201%200%200%200%20.776.746L13%2018%22/%3E%3Cpath%20d%3D%22m2.3%202.3%207.286%207.286%22/%3E%3Ccircle%20cx%3D%2211%22%20cy%3D%2211%22%20r%3D%222%22/%3E%3C/svg%3E"); }

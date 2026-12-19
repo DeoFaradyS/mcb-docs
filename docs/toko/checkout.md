@@ -34,7 +34,8 @@ Satu transaksi tetap **1 voucher**. Keranjang dan Checkout memakai voucher yang 
 |---|---|
 | Belum punya alamat | Form **Tambah alamat** langsung muncul, ongkir belum tampil, tombol Bayar nonaktif |
 | Klik **Ganti alamat** | Modal **Pilih alamat**: daftar alamat tersimpan, tombol Ubah, Tambah alamat baru |
-| Field form | Nama penerima, Nomor HP, Kecamatan / kode pos (cari, provinsi & kota terisi otomatis), Alamat lengkap, checkbox Jadikan alamat utama |
+| Field form | Nama penerima, Nomor telepon (wajib, awalan +62, [format sama dengan Profil](/akun/profil#format-nomor-telepon)), Kecamatan / kode pos (cari, provinsi & kota terisi otomatis), Alamat lengkap, checkbox Jadikan alamat utama |
+| Form Tambah alamat dibuka | Nama penerima terisi dari Nama lengkap, Nomor telepon terisi dari [Profil](/akun/profil#isian) kalau sudah ada. Keduanya boleh diubah |
 | Alamat diganti | Ongkir dan pilihan kurir dihitung ulang |
 
 ## Kurir

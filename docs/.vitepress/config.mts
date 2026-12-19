@@ -2,7 +2,7 @@ import { defineConfig } from 'vitepress'
 
 // Status halaman di sidebar: 'ready' = siap dikoding, 'design' = masih didesain
 const p = (text: string, link: string, status: 'ready' | 'design') => ({
-  text: `${text}<span class="sb-badge sb-${status}">${status === 'ready' ? 'Ready' : 'Design'}</span>`,
+  text: `${text}<span class="sb-badge sb-${status}" title="${status === 'ready' ? 'Ready to dev' : 'Masih desain'}" aria-label="${status === 'ready' ? 'Ready to dev' : 'Masih desain'}"></span>`,
   link
 })
 
@@ -43,12 +43,12 @@ export default defineConfig({
 
       role('Customer'),
       { text: 'Konten', items: [
-        p('Beranda', '/konten/beranda', 'design'),
-        p('Artikel', '/konten/artikel', 'design')
+        p('Beranda', '/konten/beranda', 'ready'),
+        p('Artikel', '/konten/artikel', 'ready')
       ] },
       { text: 'Akun', items: [
         p('Masuk & daftar', '/akun/masuk', 'ready'),
-        p('Profil', '/akun/profil', 'design')
+        p('Profil', '/akun/profil', 'ready')
       ] },
       { text: 'Kelas', items: [
         p('Katalog kelas', '/kelas/katalog', 'design'),
@@ -72,8 +72,16 @@ export default defineConfig({
       { text: 'Akun', items: [
         p('Masuk admin', '/akun/admin-masuk', 'ready')
       ] },
+      // Urutan ikut sidebar admin: Mentor, Kelas, Langganan, Toko, Promo, Konten
+      { ...p('Mentor', '/mentor/admin-mentor', 'ready'), items: [] },
       { text: 'Kelas', items: [
-        p('Kelas', '/kelas/admin-kelas', 'design')
+        p('Kelas', '/kelas/admin-kelas', 'ready'),
+        p('Kategori', '/kelas/admin-kategori-kelas', 'ready')
+      ] },
+      { text: 'Langganan', items: [
+        p('Paket', '/langganan/admin-paket', 'ready'),
+        p('Transaksi', '/langganan/admin-transaksi', 'ready'),
+        p('Member', '/langganan/admin-member', 'ready')
       ] },
       { text: 'Toko', items: [
         p('Produk', '/toko/admin-produk', 'design'),
@@ -83,6 +91,11 @@ export default defineConfig({
       ] },
       { text: 'Promo', items: [
         p('Voucher', '/promo/admin-voucher', 'design')
+      ] },
+      { text: 'Konten', items: [
+        p('Artikel', '/konten/admin-artikel', 'ready'),
+        p('Kategori', '/konten/admin-kategori-artikel', 'ready'),
+        p('Banner', '/konten/admin-banner', 'ready')
       ] },
 
       {
