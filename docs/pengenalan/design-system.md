@@ -71,5 +71,5 @@ Produk, Pesanan, Paket, dan Voucher menyusul saat halamannya dibahas. Banner tid
 
 | Design system | Halaman |
 |---|---|
-| MCB | [Masuk & daftar](/auth/), Beranda, Kelas, Produk, Artikel, Kelas saya, Langganan, Pesanan, Profil, Keranjang, Checkout |
-| Preline | [Login admin](/auth/admin), Dashboard, Kategori, Author, Video, Artikel, Paket, Member, Voucher, Transaksi, Kontak |
+| MCB | [Masuk & daftar](/akun/masuk), Beranda, Kelas, Produk, Artikel, Kelas saya, Langganan, Pesanan, Profil, Keranjang, Checkout |
+| Preline | [Login admin](/akun/admin-masuk), Dashboard, Kategori, Author, Video, Artikel, Paket, Member, Voucher, Transaksi, Kontak |

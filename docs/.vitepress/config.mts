@@ -20,7 +20,8 @@ export default defineConfig({
   // File lama yang sudah diganti, tidak ikut dipublikasikan
   srcExclude: [
     'auth/**', 'paket.md', 'voucher.md', 'video.md', 'artikel.md', 'transaksi.md', 'profil.md', 'changelog.md',
-    'pengenalan/**', 'customer/**', 'admin/**'
+    'pengenalan/fitur.md', 'pengenalan/hak-akses.md', 'pengenalan/istilah.md', 'pengenalan/role.md',
+    'customer/**', 'admin/**'
   ],
 
   themeConfig: {
