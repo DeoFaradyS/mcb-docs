@@ -22,10 +22,6 @@ Shooting     Recoil Control M416   1. Pegangan & posisi jari   [Video]
 
 Satu kelas punya **1 mentor**, diambil dari menu [Mentor](/mentor/admin-mentor). Kelas dibuka lewat paket langganan, diatur di [Paket › Akses kelas](/langganan/admin-paket#akses-kelas).
 
-::: tip Progres belajar
-Materi video otomatis selesai saat ditonton ±90%. Semua materi punya tombol **Tandai selesai**. Progres kelas = materi selesai ÷ total materi.
-:::
-
 ::: info Menu admin berubah
 Grup Kelas sekarang: **Kelas, Kategori**. Menu *Video* dihapus (video diunggah lewat materi). Menu *Author* pindah jadi **[Mentor](/mentor/admin-mentor)** di bawah Dashboard.
 :::
@@ -36,9 +32,9 @@ Grup Kelas sekarang: **Kelas, Kategori**. Menu *Video* dihapus (video diunggah l
 |---|---|
 | Toolbar | Cari judul, filter Kategori dan Status, tombol **+ Tambah kelas** |
 | Kolom | Kelas (thumbnail + judul), Kategori, Mentor, Materi, Tanggal terbit, Status, Edit / Hapus |
-| Tanggal terbit | Terbit: tanggal tayang. Terjadwal: tanggal + jam jadwal. Draft: — |
+| Tanggal terbit | Terbit: tanggal tayang. Draft: — |
 | Kategori kosong | Tampil — |
-| Status | Badge hijau **Terbit**, biru **Terjadwal**, abu-abu **Draft** |
+| Status | Switch + label. Nyala = **Terbit**, mati = **Draft** |
 | Urutan | Terbaru di atas |
 
 ## Form kelas
@@ -46,7 +42,7 @@ Grup Kelas sekarang: **Kelas, Kategori**. Menu *Video* dihapus (video diunggah l
 Halaman 2 kolom, sama dengan form Artikel. Tiap bagian berupa [card dengan header](/pengenalan/design-system#card-form):
 
 - **Kiri:** card **Informasi kelas** (Judul, lalu Kategori + Mentor sebaris, lalu Deskripsi), lalu card **Materi**.
-- **Kanan:** card **Thumbnail**, lalu card **Status** berisi pilihan status dan tombol Batal / Simpan.
+- **Kanan:** card **Thumbnail**, lalu card **Status** berisi switch **Tampilkan di katalog Kelas** dan tombol Batal / Simpan.
 
 | Isian | Wajib | Aturan |
 |---|---|---|
@@ -55,22 +51,19 @@ Halaman 2 kolom, sama dengan form Artikel. Tiap bagian berupa [card dengan heade
 | Mentor | Ya | Pilih 1 dari menu Mentor |
 | Deskripsi | Tidak | Teks biasa |
 | Thumbnail | Ya | Rasio 16:9, JPG / PNG, maks. 2 MB |
-| Status | Ya | Draft (default) / Terbit / Terjadwal |
-| Materi | Ya, kalau Terbit / Terjadwal | Minimal 1 materi. Urutan diatur dengan seret ⋮⋮ |
+| Status | Ya | Switch. Mati = Draft (default), nyala = Terbit |
+| Materi | Ya, kalau Terbit | Minimal 1 materi. Urutan diatur dengan seret ⋮⋮ |
 
 Isian wajib ditandai bintang merah **\***. Form Tambah mulai kosong (placeholder abu-abu, "Belum ada materi"). Form Edit terisi data kelas, dengan badge status di sebelah judul.
 
 ## Status kelas
 
-Sama dengan [status Artikel](/konten/admin-artikel#status-artikel).
+Hanya dua status, diatur dengan switch. Kelas tidak punya jadwal terbit.
 
-| Status | Arti | Tampil di katalog | Tombol |
+| Status | Switch | Arti | Tampil di katalog |
 |---|---|---|---|
-| Draft | Masih disiapkan | Tidak | Simpan draft |
-| Terbit | Sudah tayang | Ya | Terbitkan |
-| Terjadwal | Menunggu tanggal & jam terbit | Otomatis tampil saat waktunya tiba | Jadwalkan |
-
-Status Terjadwal memunculkan isian **Tanggal & jam terbit \*** (WIB). Isian dan kalendernya sama dengan Artikel, lihat [Pilih jadwal](/konten/admin-artikel#pilih-jadwal).
+| Draft | Mati | Masih disiapkan | Tidak |
+| Terbit | Nyala | Sudah tayang | Ya |
 
 ## Materi (modal)
 
@@ -92,13 +85,12 @@ Status Terjadwal memunculkan isian **Tanggal & jam terbit \*** (WIB). Isian dan 
   <StateCard name="Daftar kelas" when="mcb-admin-kelas · Kelas" img="/screens/admin-kelas.png" />
   <StateCard name="Tambah kelas" when="mcb-admin-kelas · Kelas" img="/screens/admin-kelas-form.png" />
   <StateCard name="Edit kelas" when="mcb-admin-kelas · Kelas" img="/screens/admin-kelas-edit.png" />
-  <StateCard name="Pilih jadwal" when="mcb-admin-kelas · Kelas" img="/screens/admin-kelas-pilih-jadwal.png" />
   <StateCard name="Tambah materi" when="mcb-admin-kelas · Kelas" img="/screens/admin-materi.png" />
 </StateGrid>
 
 ## Activity diagram
 
-Alur tambah / edit kelas (materi, upload video, status Terjadwal) dan hapus kelas.
+Alur tambah / edit kelas (materi, upload video, status Draft / Terbit) dan hapus kelas.
 
 <DrawioViewer src="/diagram/kelas-admin.drawio" />
 
@@ -120,10 +112,8 @@ Nomor sama dengan section di file FigCraft.
 
 <StateGrid>
   <StateCard name="2.1 Tambah kelas" when="Klik + Tambah kelas" img="/screens/admin-kelas-form.png" />
-  <StateCard name="2.2 Terjadwal" when="Pilih status Terjadwal" img="/screens/admin-kelas-terjadwal.png" />
-  <StateCard name="2.3 Pilih jadwal" when="Klik isian tanggal & jam" img="/screens/admin-kelas-pilih-jadwal.png" />
-  <StateCard name="2.4 Error isian" when="Klik simpan, ada isian salah" img="/screens/admin-kelas-error.png" />
-  <StateCard name="2.5 Edit kelas" when="Klik Edit" img="/screens/admin-kelas-edit.png" />
+  <StateCard name="2.2 Error isian" when="Klik simpan, ada isian salah" img="/screens/admin-kelas-error.png" />
+  <StateCard name="2.3 Edit kelas" when="Klik Edit" img="/screens/admin-kelas-edit.png" />
 </StateGrid>
 
 **3. Materi**
@@ -152,7 +142,8 @@ Nomor sama dengan section di file FigCraft.
 |---|---|
 | Klik + Tambah kelas | Ke form "Tambah kelas" |
 | Klik Edit | Ke form "Edit kelas" |
-| Klik Simpan draft / Terbitkan / Jadwalkan, isian benar | Kembali ke daftar, toast "Kelas berhasil ditambahkan" / "Kelas diterbitkan" / "Kelas dijadwalkan" |
+| Klik Simpan di form Tambah, isian benar | Kembali ke daftar, toast "Kelas berhasil ditambahkan" |
+| Geser switch di tabel | Status langsung berubah. Ke Terbit ditolak kalau kelas belum punya materi |
 | Klik Simpan di form Edit | Kembali ke daftar, toast "Kelas berhasil diperbarui" |
 | Klik Batal atau panah kembali | Kembali ke daftar, tidak ada yang disimpan |
 | Klik + Tambah materi / Edit materi | Modal materi terbuka |
@@ -171,9 +162,7 @@ Isian salah diberi garis merah dan pesan merah di bawahnya.
 | Mentor | Belum dipilih | Pilih mentor. |
 | Thumbnail | Kosong | Thumbnail wajib diunggah. |
 | Thumbnail | Bukan JPG / PNG, atau lebih dari 2 MB | Thumbnail harus JPG atau PNG, maks. 2 MB. |
-| Materi | Terbit / Terjadwal tanpa materi | Tambah minimal 1 materi sebelum kelas terbit. |
-| Tanggal & jam terbit | Kosong | Isi tanggal dan jam terbit. |
-| Tanggal & jam terbit | Sudah lewat | Jadwal harus setelah waktu sekarang. |
+| Materi | Terbit tanpa materi | Tambah minimal 1 materi sebelum kelas terbit. |
 | Judul materi | Kosong | Judul materi wajib diisi. |
 | Video & teks materi | Dua-duanya kosong | Isi video atau teks dulu, minimal salah satu. (kotak info jadi merah) |
 | Video materi | Bukan MP4 / lebih dari 500 MB | Video harus MP4, maks. 500 MB. |
@@ -184,10 +173,10 @@ Isian salah diberi garis merah dan pesan merah di bawahnya.
 |---|---|
 | Simpan materi tanpa video dan teks | Tombol tetap aktif, klik memunculkan pesan error (3.3) |
 | Modal materi ditutup saat upload | Upload dibatalkan, video tidak tersimpan |
-| Hapus kelas yang sedang dipelajari member | Boleh, karena member mengakses lewat langganan, bukan membeli per kelas. Modal menampilkan jumlah member dan saran ubah ke Draft. Progres member ikut hilang |
+| Hapus kelas yang sedang dipelajari member | Boleh, karena member mengakses lewat langganan, bukan membeli per kelas. Modal menampilkan jumlah member dan saran ubah ke Draft. Kelas hilang dari Riwayat kelas member |
 | Hapus kelas | Semua materinya ikut terhapus. Data masih bisa dipulihkan |
 | Hapus kategori yang masih dipakai | Boleh, kelasnya jadi tanpa kategori |
 | Hapus mentor yang masih dipakai | Ditolak, lihat [Mentor](/mentor/admin-mentor) |
-| Ubah urutan materi | Progres member tetap, hanya urutan tampil yang berubah |
+| Ubah urutan materi | Hanya urutan tampil yang berubah |
 | Lampiran sudah 5 file | Tombol + Tambah file hilang |
 

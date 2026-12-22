@@ -23,10 +23,10 @@ Satu folder per modul: konten/, akun/, kelas/, langganan/, toko/, promo/. Halama
 - [Katalog kelas](/mcb-docs/kelas/katalog): cari, filter paket, urutkan
 - [Detail modul](/mcb-docs/kelas/detail-modul): materi, preview gratis, materi terkunci sesuai paket
 - [Kelas saya](/mcb-docs/kelas/kelas-saya): progres belajar, lanjutkan materi
-- [Kelas (admin)](/mcb-docs/kelas/admin-kelas): USULAN. Kategori → Kelas → Materi; materi = video dan/atau teks + lampiran opsional
+- [Kelas (admin)](/mcb-docs/kelas/admin-kelas): USULAN. Kategori → Kelas → Materi; materi = video dan/atau teks + lampiran opsional. Status hanya Draft / Terbit lewat switch, tanpa jadwal terbit
 
 ## Langganan
-- [Paket & langganan](/mcb-docs/langganan/paket): status, ganti paket, berhenti, pembayaran
+- [Paket & langganan](/mcb-docs/langganan/paket): status, ganti paket (bebas ke paket lebih murah atau lebih mahal; bayar penuh, sisa paket lama hangus; tanpa batal, refund, atau perpanjangan otomatis), pembayaran. Paket yang sama tidak bisa dibeli selama masih aktif; pemilik paket Selamanya tidak bisa ganti
 
 ## Toko
 - [Produk](/mcb-docs/toko/produk): katalog dan detail produk fisik

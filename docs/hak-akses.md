@@ -12,10 +12,10 @@
 | Keluar | <span class="icon-no"><Icon name="minus" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-no"><Icon name="minus" /></span> |
 | **Kelas** | | | | |
 | [Katalog kelas](/kelas/katalog) | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-no"><Icon name="minus" /></span> |
-| [Detail modul](/kelas/detail-modul) | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-no"><Icon name="minus" /></span> |
+| [Detail kelas](/kelas/detail-modul) | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-no"><Icon name="minus" /></span> |
 | Preview materi gratis | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-no"><Icon name="minus" /></span> |
 | Materi berbayar | <span class="icon-no"><Icon name="minus" /></span> | <span class="icon-no"><Icon name="minus" /></span> | <span class="icon-yes"><Icon name="check" /></span> sesuai paket | <span class="icon-no"><Icon name="minus" /></span> |
-| [Kelas saya](/kelas/kelas-saya) | <span class="icon-no"><Icon name="minus" /></span> | <span class="icon-no"><Icon name="minus" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-no"><Icon name="minus" /></span> |
+| [Riwayat kelas](/kelas/riwayat-kelas) | <span class="icon-no"><Icon name="minus" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-no"><Icon name="minus" /></span> |
 | **Langganan** | | | | |
 | [Beli paket](/langganan/paket) | <span class="icon-no"><Icon name="minus" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-no"><Icon name="minus" /></span> |
 | [Tukar kode](/promo/voucher-saya) | <span class="icon-no"><Icon name="minus" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-yes"><Icon name="check" /></span> | <span class="icon-no"><Icon name="minus" /></span> |

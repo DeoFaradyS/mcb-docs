@@ -12,13 +12,15 @@
 
 ## Activity diagram
 
-<DrawioViewer />
+<DrawioViewer src="/diagram/kelas-katalog.drawio" />
 
 ## State
 
 <StateGrid>
   <StateCard name="Default" when="Halaman dibuka" img="/screens/kelas.png" />
-  <StateCard name="Hasil kosong" when="Cari / filter tidak ketemu" />
+  <StateCard name="Dropdown kategori" when="Klik filter Kategori" img="/screens/kelas-dropdown-kategori.png" />
+  <StateCard name="Dropdown urutkan" when="Klik Urutkan" img="/screens/kelas-dropdown-urutkan.png" />
+  <StateCard name="Hasil kosong" when="Cari / filter tidak ketemu" img="/screens/kelas-tidak-ditemukan.png" />
   <StateCard name="Gagal muat" when="Server error" />
 </StateGrid>
 
@@ -26,14 +28,13 @@
 
 | Kondisi | Hasil |
 |---|---|
-| Klik kartu kelas | Ke Detail modul |
+| Klik kartu kelas | Ke [Detail kelas](/kelas/detail-modul) |
 
 ## Edge case
 
 | Kasus | Penanganan |
 |---|---|
+| Halaman dibuka | Urutan default **Terbaru** |
 | Filter tanpa hasil | Tombol reset filter |
+| Kartu kelas | Tanpa badge paket. Paket disebut di Detail kelas yang terkunci, filter Paket tetap ada |
 
-## Keputusan terbuka
-
-- [ ] Urutan default katalog

@@ -18,7 +18,7 @@
 | Klik **Masuk** di navbar | Modal masuk terbuka |
 | Klik ikon keranjang | Modal masuk terbuka |
 | Klik **Tambah ke keranjang** / **Beli sekarang** | Modal masuk terbuka |
-| Buka URL halaman member (Pesanan, Kelas saya, dll.) | Ke Beranda dengan modal masuk terbuka |
+| Buka URL halaman member (Pesanan, Riwayat kelas, dll.) | Ke Beranda dengan modal masuk terbuka |
 
 ::: info Navbar guest
 Navbar guest hanya punya satu tombol **Masuk** (tidak ada tombol Daftar terpisah). Ikon keranjang tampil **tanpa badge** jumlah. Badge baru muncul setelah masuk.

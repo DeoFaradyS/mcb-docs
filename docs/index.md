@@ -21,7 +21,7 @@ Fitur dikelompokkan per urusan bisnis. Desain dan dokumentasi mengikuti pembagia
 |---|---|---|
 | **Konten** | [Beranda](/konten/beranda), [artikel](/konten/artikel) | Artikel, kontak |
 | **Akun** | [Masuk Google](/akun/masuk), [profil](/akun/profil) | [Masuk admin](/akun/admin-masuk) |
-| **Kelas** | [Katalog kelas](/kelas/katalog), [detail modul](/kelas/detail-modul), [kelas saya](/kelas/kelas-saya) | [Kelas](/kelas/admin-kelas), kategori kelas, author, video |
+| **Kelas** | [Katalog kelas](/kelas/katalog), [detail kelas](/kelas/detail-modul), [riwayat kelas](/kelas/riwayat-kelas) | [Kelas](/kelas/admin-kelas), kategori kelas, author, video |
 | **Langganan** | [Paket, bayar, ganti / berhenti](/langganan/paket) | [Paket](/langganan/admin-paket), [transaksi](/langganan/admin-transaksi), [member](/langganan/admin-member) |
 | **Toko** | [Produk](/toko/produk), [keranjang](/toko/keranjang), [checkout](/toko/checkout), [pesanan](/toko/pesanan) | [Produk](/toko/admin-produk), [pesanan](/toko/admin-pesanan), [kategori produk](/toko/admin-kategori-produk), [pengaturan toko](/toko/admin-pengaturan-toko) |
 | **Promo** | [Voucher & kode](/promo/voucher-saya), pasang voucher di keranjang / checkout / bayar paket | [Voucher](/promo/admin-voucher) |
@@ -65,7 +65,7 @@ Aplikasi kelas **sudah berjalan**. Proyek ini berisi dua pekerjaan:
 
 | Pekerjaan | Isi |
 |---|---|
-| **Redesign kelas** <Status type="berubah" /> | Tampilan baru, paket bertingkat, progress belajar, ganti dan berhenti langganan |
+| **Redesign kelas** <Status type="berubah" /> | Tampilan baru, paket bertingkat, riwayat kelas, ganti dan berhenti langganan |
 | **Ecommerce** <Status type="baru" /> | Katalog produk, keranjang, checkout, pesanan, pelacakan pengiriman |
 
 ::: tip Transaksi dipisah

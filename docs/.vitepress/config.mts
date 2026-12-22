@@ -52,12 +52,12 @@ export default defineConfig({
         p('Profil', '/akun/profil', 'ready')
       ] },
       { text: 'Kelas', items: [
-        p('Katalog kelas', '/kelas/katalog', 'design'),
-        p('Detail modul', '/kelas/detail-modul', 'design'),
-        p('Kelas saya', '/kelas/kelas-saya', 'design')
+        p('Katalog kelas', '/kelas/katalog', 'ready'),
+        p('Detail kelas', '/kelas/detail-modul', 'ready'),
+        p('Riwayat kelas', '/kelas/riwayat-kelas', 'ready')
       ] },
       { text: 'Langganan', items: [
-        p('Paket & langganan', '/langganan/paket', 'design')
+        p('Paket & langganan', '/langganan/paket', 'ready')
       ] },
       { text: 'Toko', items: [
         p('Produk', '/toko/produk', 'design'),

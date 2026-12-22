@@ -9,12 +9,19 @@
 | Aturan | Isi |
 |---|---|
 | Model | Prabayar. Bayar sekali, aktif sesuai durasi. Tidak ada perpanjangan otomatis |
-| Paket aktif | 1 member = 1 paket aktif |
+| Paket aktif | 1 member = 1 paket aktif. Akses selalu dari paket aktif |
 | Cancel | Tidak ada. Pembayaran tidak bisa dibatalkan atau dikembalikan |
-| Ganti paket | Sama dengan beli paket baru: langsung aktif, masa aktif mulai hari itu, sisa paket lama hangus. Sebelum bayar, customer melihat peringatan dan wajib centang setuju |
-| Paket Selamanya | Tidak bisa ganti paket |
+| Upgrade / downgrade | Tidak ada. Semua perpindahan paket disebut **Ganti paket** dengan aturan yang sama |
+| Ganti paket | Boleh ke paket mana saja, **lebih murah atau lebih mahal**. Bayar penuh, paket baru langsung aktif setelah pembayaran berhasil |
+| Paket yang sama | Tidak bisa dibeli selama masih aktif |
+| Ganti berkali-kali | Tidak dibatasi |
+| Paket habis | Member boleh membeli paket apa pun |
+| Sisa paket lama saat ganti | **Hangus**. Member wajib menyetujui sebelum bayar |
+| Perpanjang | Tidak ada. Beli paket yang sama baru bisa setelah paket habis |
+| Paket Selamanya | Pemiliknya tidak bisa ganti paket |
+| Paket Tampil off | Tidak bisa dibeli. Masa aktif yang berjalan tetap sampai habis |
 
-Contoh: Paket Bulanan aktif 15–30 Jan. Tanggal 16 Jan member beli Paket Tahunan. Paket Bulanan langsung berakhir, Paket Tahunan aktif 16 Jan 2027 – 16 Jan 2028.
+Contoh: member punya Paket Tahunan. Ia boleh ganti ke Paket Bulanan, sisa masa aktif Tahunan hangus.
 
 ## Daftar paket
 
@@ -39,6 +46,7 @@ Halaman 2 kolom, sama dengan form Kelas dan Artikel:
 | Isian | Wajib | Aturan |
 |---|---|---|
 | Nama paket | Ya | Maks. 40 karakter, tidak boleh sama dengan paket lain |
+| Durasi + Akses kelas | — | Usulan: tolak kalau sama persis dengan paket lain |
 | Durasi | Ya, kecuali Berlaku selamanya | Angka dalam hari, min. 1 |
 | Berlaku selamanya | Tidak | Centang = tanpa batas waktu, Durasi nonaktif |
 | Harga | Ya | Rupiah, min. 1.000 |
@@ -55,7 +63,7 @@ Isian wajib ditandai bintang merah **\***. Form Tambah mulai kosong (placeholder
 | Semua kelas | Semua kelas yang terbit, termasuk kelas baru nanti |
 | Pilih kelas | Hanya kelas yang dicentang. Kelas baru tidak otomatis masuk |
 
-Pilih kelas memunculkan: kolom cari judul kelas, daftar kelas (checkbox, thumbnail, judul, kategori · jumlah materi), teks "3 dari 12 kelas dipilih", dan link **Pilih semua**. Daftar berisi kelas Terbit dan Terjadwal.
+Pilih kelas memunculkan: kolom cari judul kelas, daftar kelas (checkbox, thumbnail, judul, kategori · jumlah materi), teks "3 dari 12 kelas dipilih", dan link **Pilih semua**. Daftar berisi kelas Terbit.
 
 Akses hanya diatur di sini. Form [Kelas](/kelas/admin-kelas) tidak punya isian paket.
 
@@ -146,7 +154,7 @@ Isian salah diberi garis merah dan pesan merah di bawahnya.
 | Kelas dihapus | Otomatis keluar dari paket. Paket Pilih kelas yang jadi 0 kelas tetap ada, admin pilih ulang |
 | Kelas baru terbit | Masuk otomatis hanya ke paket Semua kelas |
 | Materi preview gratis | Tetap bisa dibuka tanpa paket |
-| Paket Tampil off | Tidak muncul di halaman Langganan. Member yang sudah berlangganan tidak terpengaruh |
+| Paket Tampil off | Tidak muncul di halaman Langganan. Masa aktif member yang berjalan tidak terpengaruh |
 | Paket rekomendasi di-Tampil off / dihapus | Rekomendasi otomatis jadi Tidak ada |
 | Semua paket Tampil off | Halaman Langganan menampilkan "Belum ada paket" |
 | Hapus paket yang belum pernah dibeli | Boleh, permanen |

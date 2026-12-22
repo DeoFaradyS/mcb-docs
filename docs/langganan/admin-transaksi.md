@@ -170,7 +170,7 @@ Nomor sama dengan section di file FigCraft.
 |---|---|
 | Menunggu lewat batas bayar | Otomatis jadi Kedaluwarsa |
 | Member bayar setelah Gagal / Kedaluwarsa | Tidak bisa. Member membuat transaksi baru, muncul sebagai baris baru |
-| Transaksi Ganti paket berhasil | Paket lama berakhir hari itu, sisa hangus |
+| Ganti paket berhasil | Paket baru langsung aktif. Sisa paket lama [hangus](/langganan/admin-paket#aturan-langganan) |
 | Voucher potongan 100% | Total Rp 0, status langsung Berhasil, Metode "Voucher" |
 | Paket dihapus / Tampil off | Transaksi lama tetap tampil dengan nama paket saat dibeli |
 | Member menghapus akun | Transaksi tetap ada, nama tetap tampil |

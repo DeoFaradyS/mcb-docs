@@ -31,7 +31,7 @@
 | Jumlah | 1 pesanan = 1 voucher, walau beli lebih dari 1 produk pemicu |
 | Anti dijual lagi | Tanpa kode. Hanya muncul di Voucher saya pembeli; saat dipakai sistem cek pemilik = akun yang login |
 | Masa berlaku | **Berlaku setelah diterima** (contoh 30 hari) |
-| Dipakai | Paket langsung aktif tanpa bayar. Kalau masih langganan, masa aktif ditambah |
+| Dipakai | Paket langsung aktif tanpa bayar. Paket sama: masa aktif ditambah. Paket lebih mahal: ikut aturan [upgrade](/langganan/admin-paket#aturan-langganan). Paket lain yang lebih murah atau sama harganya: ditolak, bisa dipakai setelah paket aktif habis (selama voucher belum kedaluwarsa) |
 
 | Data (usulan untuk dev) | Isi |
 |---|---|
@@ -105,7 +105,6 @@
 
 ## Keputusan terbuka
 
-- [ ] Member Elite dapat voucher gratis Pro: tambah masa, ganti paket, atau ditolak?
 - [ ] Aturan kode voucher (panjang, huruf / angka) dan apakah harus unik selamanya
 - [ ] Voucher yang sedang berjalan boleh diedit / dihapus? (Shopee: hanya bisa ubah waktu berakhir dan tambah kuota)
 - [ ] Desain Edit dan Hapus voucher menyusul

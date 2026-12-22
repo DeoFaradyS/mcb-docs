@@ -2,6 +2,47 @@
 
 <p class="lead">Catatan setiap ada update di dokumentasi. Terbaru di atas.</p>
 
+## 22 Desember 2026
+
+<div class="upd">
+
+- **Kelas (customer)** <Badge type="tip" text="Ready to dev" />  
+  [Katalog kelas](/kelas/katalog), [Detail kelas](/kelas/detail-modul), dan [Riwayat kelas](/kelas/riwayat-kelas) jadi **Ready to dev**. Activity diagram ketiga halaman ditambahkan, juga gambar dropdown dan hasil kosong. Guest boleh membuka materi preview gratis tanpa masuk, urutan default katalog Terbaru.
+
+- **[Detail kelas](/kelas/detail-modul)** <Badge type="warning" text="Ubah" />  
+  Mentor (foto + nama) tampil di bawah judul kelas. State 2.7 Paket tidak mencakup ditambahkan, dengan tombol ganti ke paket termurah. Setelah bayar atau batal, kembali ke kelas. Video saja tanpa teks.
+- **[Katalog kelas](/kelas/katalog)** <Badge type="danger" text="Hapus" />  
+  Badge Gratis / paket di kartu kelas dihapus.
+- **[Kelas (admin)](/kelas/admin-kelas), [Member](/langganan/admin-member)** <Badge type="danger" text="Hapus" />  
+  Tandai selesai dan progres belajar dihapus. Detail member menampilkan Riwayat kelas.
+
+- **[Riwayat kelas](/kelas/riwayat-kelas)** <Badge type="warning" text="Ubah" />  
+  Nama halaman **Kelas saya** jadi **Riwayat kelas**. Progres belajar dihapus. State Paket habis dihapus (ditangani di Detail kelas), state kosong jadi **Belum ada riwayat**.
+- **[Detail kelas](/kelas/detail-modul)** <Badge type="warning" text="Ubah" />  
+  Nama halaman Detail modul jadi Detail kelas. State 2.1–2.6 ditambahkan dengan gambar dari FigCraft.
+
+- **[Paket & langganan](/langganan/paket)** <Badge type="tip" text="Ready to dev" />  
+  Status jadi **Ready to dev**. Activity diagram ganti paket dan bayar ditambahkan. Aturan ditegaskan: 1 member 1 paket aktif, tidak ada upgrade / downgrade.
+
+- **[Paket & langganan](/langganan/paket)** <Badge type="warning" text="Ubah" />  
+  Halaman Pembayaran (1.3) dan state Downgrade diblokir dihapus, bayar lewat popup Midtrans. Ganti paket (1.2): tombol Kembali tanpa judul, paket mengikuti Beranda, paket aktif nonaktif berlabel Paket kamu, Ringkasan (paket, subtotal, total), peringatan sisa hangus. Modal Detail transaksi jadi 2 kolom dengan rincian Subtotal, Diskon / promo, Total. State Menunggu (1.5) menampilkan nama paket dan kolom Detail. Gambar dan file desain diperbarui.
+
+</div>
+
+## 21 Desember 2026
+
+<div class="upd">
+
+- **[Kelas (admin)](/kelas/admin-kelas)** <Badge type="warning" text="Ubah" />  
+  Fitur **Terjadwal** dihapus. Status tinggal Draft / Terbit, diatur dengan switch di tabel dan card Status. Gambar diperbarui dari FigCraft.
+
+- **Aturan langganan baru** <Badge type="warning" text="Ubah" />  
+  [Paket (admin)](/langganan/admin-paket#aturan-langganan): **ganti paket** bebas, ke yang lebih murah atau lebih mahal. Bayar penuh, paket baru langsung aktif, sisa paket lama **hangus** setelah member menyetujui. Paket yang sama tidak bisa dibeli selama masih aktif, dan pemilik paket Selamanya tidak bisa ganti.
+- **[Paket & langganan](/langganan/paket)** <Badge type="warning" text="Ubah" />  
+  Gambar diperbarui dari FigCraft. Fitur berhenti langganan dihapus. State Belum langganan dan Menunggu pembayaran sudah ada gambarnya. State Downgrade diblokir tidak dipakai lagi. Frame 1.2 masih perlu konfirmasi ganti paket. Riwayat pembayaran: kolom Metode diganti Detail, ada modal Detail transaksi (1.1b) tanpa cetak invoice.
+
+</div>
+
 ## 19 Desember 2026
 
 <div class="upd">

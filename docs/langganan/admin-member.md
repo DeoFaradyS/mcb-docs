@@ -66,7 +66,7 @@ Halaman 1 kolom, dibuka dari tombol Detail. Judul header **Member**, judul halam
 |---|---|
 | Informasi akun | Inisial, nama + badge status akun (Aktif hijau / Nonaktif merah), email. Di kanan baris ini tombol **Nonaktifkan akun** (putih, teks merah) atau **Aktifkan akun** (biru). Di bawahnya 2 kolom (label kecil di atas, nilai di bawah): Paket, Masa aktif, Bergabung, Terakhir aktif. Tanpa paket: "Belum punya paket" dan —. Hanya dilihat, tidak bisa diubah |
 | Riwayat transaksi | 5 transaksi terakhir (tanggal, no. invoice, paket, total, status), link **Lihat semua di Transaksi** |
-| Progres kelas | Kelas yang pernah dibuka: judul, persen, jumlah materi selesai, terakhir dibuka |
+| Riwayat kelas | Kelas yang pernah dibuka: judul, terakhir dibuka |
 
 Lihat semua di Transaksi membuka halaman [Transaksi](/langganan/admin-transaksi) dengan cari terisi nama member.
 
@@ -77,7 +77,7 @@ Untuk hadiah atau kompensasi, admin membuat voucher potongan 100% di menu Vouche
 | Aturan | Isi |
 |---|---|
 | Efek | Member tidak bisa masuk dan membuka kelas |
-| Data | Paket, progres, dan riwayat transaksi tetap tersimpan |
+| Data | Paket, riwayat kelas, dan riwayat transaksi tetap tersimpan |
 | Masa aktif | Tetap berjalan, tidak dijeda |
 | Aktifkan lagi | Tombol **Aktifkan akun** di detail member. Member bisa masuk lagi sesuai paketnya |
 
@@ -149,4 +149,4 @@ Nomor sama dengan section di file FigCraft.
 | Paket berakhir saat akun nonaktif | Status tetap Nonaktif. Setelah diaktifkan, status jadi Aktif dan paketnya tetap berakhir |
 | Member minta hadiah / kompensasi paket | Admin membuat voucher potongan 100%, member checkout sendiri |
 | Pembayaran berhasil tapi paket tidak aktif | Dicek di Transaksi dan payment gateway. Status diperbarui dari payment gateway, bukan diubah manual |
-| Belum ada kelas dibuka | Card Progres kelas: "Belum ada kelas yang dibuka." |
+| Belum ada kelas dibuka | Card Riwayat kelas: "Belum ada kelas yang dibuka." |
