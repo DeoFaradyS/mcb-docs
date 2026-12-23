@@ -22,6 +22,9 @@
 | Urutkan | Terbaru (default), Harga terendah, Harga tertinggi |
 | Jumlah | "Menampilkan X dari Y produk" |
 | Produk habis | Tetap tampil dengan badge **Habis** dan kartu pudar, masih bisa dibuka |
+| Harga di kartu | Variasi beda harga: **Mulai Rp…** (harga terendah) |
+| Status off di admin | Produk tidak tampil di toko |
+| Pilihan warna | Tampil dengan bulatan warna di detail produk |
 
 ::: info Tanpa urutan Terlaris
 Opsi Terlaris tidak dipakai dulu karena butuh data jumlah terjual.

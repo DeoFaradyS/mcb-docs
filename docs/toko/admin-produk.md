@@ -2,121 +2,154 @@
 
 <FeatureMeta :role="['Admin']" ds="Preline" file="/files/mcb-admin-toko.figcraft" />
 
-<p class="lead">Admin mengelola produk toko: daftar, detail, tambah, edit, variasi, dan stok.</p>
+<p class="lead">Halaman admin untuk melihat, menambah, mengubah, dan menghapus produk, serta mengatur stok.</p>
 
-## Isi produk
+## Daftar produk
+
+| Bagian | Aturan |
+|---|---|
+| **Cari** | Cari pakai nama produk atau SKU |
+| **Filter** | Hanya Kategori |
+| **Kolom** | Produk, Kategori, Variasi, Harga, Stok, Status, Aksi (Detail, Edit, Hapus) |
+| **Urutkan** | Variasi, Harga, Stok. Klik sekali: kecil ke besar. Klik lagi: dibalik. Harga berentang dihitung dari harga terendah |
+| **Status** | Toggle. Biru = tampil di toko, abu-abu = disembunyikan. Langsung tersimpan dan muncul notifikasi |
+| **Urutan awal** | Terbaru ditambahkan di atas |
+
+## Isian produk
 
 | Isian | Aturan |
 |---|---|
-| **Foto** | Maks 5. Foto pertama jadi sampul. JPG / PNG / WebP, maks 2 MB per foto, min. 500×500 px, disarankan 1:1. Dikompres otomatis |
-| **Nama** | Teks |
-| **Kategori** | Dropdown dari halaman [Kategori](/toko/admin-kategori-produk). Satu produk satu kategori |
-| **Deskripsi** | Teks panjang |
-| **Berat & ukuran (P×L×T)** | Berat wajib, dipakai hitung ongkir RajaOngkir |
-| **Tampilkan di toko** | On / off. Off = produk tidak tampil di toko |
-| **Harga, stok awal, SKU** | Diisi per kombinasi variasi, atau langsung di produk kalau tanpa variasi |
+| **Foto** | Wajib minimal 1, maks 5, foto pertama jadi sampul. JPG / PNG / WebP, maks 2 MB, minimal 500×500 px (disarankan 1:1). Dikompres otomatis |
+| **Nama** | Wajib, maks 120 karakter |
+| **Kategori** | Wajib, pilih satu dari halaman [Kategori](/toko/admin-kategori-produk) |
+| **Deskripsi** | Opsional, maks 2.000 karakter |
+| **Berat** | Wajib, 1–30.000 gram, untuk hitung ongkir RajaOngkir |
+| **Ukuran paket (P×L×T)** | Opsional |
+| **Tampilkan di toko** | Mati = produk disembunyikan dari toko |
+| **Harga, stok awal** | Wajib. Harga minimal Rp100. Diisi per kombinasi variasi, tanpa variasi diisi langsung di produk |
+| **SKU** | Opsional |
 
-Otomatis dari sistem: URL produk (slug) dibuat dari nama, kondisi produk selalu **Baru**.
+Sistem mengisi otomatis: URL produk (dari nama) dan kondisi produk (selalu **Baru**).
 
 ## Variasi
 
-Contoh: *Sarung Jempol KYN Pro* dengan Warna (Hitam, Merah) × Isi (2 pasang, 4 pasang) = 4 kombinasi.
+Contoh: Warna (Hitam, Merah) × Isi (2 pasang, 4 pasang) = 4 kombinasi.
 
 | Isian | Aturan |
 |---|---|
-| **Jenis variasi** | Maks 2 jenis: Warna, Ukuran, Isi/Jumlah, Model/Tipe, Bahan, atau buat sendiri |
-| **Pilihan** | Mis. Hitam, Merah. Warna punya swatch (otomatis untuk warna umum, bisa diubah) |
-| **Kombinasi** | Maks 50. Tiap kombinasi punya harga, stok awal, SKU, dan aktif / nonaktif |
-| **SKU** | Opsional, tidak dibuat otomatis. Kalau diisi, wajib unik |
-| **Foto per warna** | Opsional, di kolom pertama tabel kombinasi |
+| **Jenis variasi** | Maks 2: Warna, Ukuran, Isi/Jumlah, Model/Tipe, Bahan, atau buat sendiri |
+| **Pilihan** | Mis. Hitam, Merah. Warna punya contoh warna yang bisa diubah |
+| **Kombinasi** | Maks 50. Tiap kombinasi punya harga, stok, SKU, dan aktif / nonaktif |
+| **SKU** | Opsional, diisi manual. Tidak boleh sama |
+| **Foto per warna** | Opsional, di kolom pertama tabel |
 
-Isi cepat: isi Harga dan Stok awal di atas tabel, klik **Terapkan ke semua**, lalu ubah yang beda saja.
+Isi cepat: isi Harga dan Stok awal di atas tabel, klik **Terapkan ke semua**, lalu ubah yang berbeda.
 
-Tanpa variasi: harga, stok, dan SKU diisi langsung di produk. Tombol **+ Tambah variasi** untuk beralih.
+Variasi tidak wajib. Tanpa variasi: isi **Harga** dan **Stok awal**, tabel variasi tampil kosong. Klik **+ Tambah variasi** untuk mulai.
+
+## Edit produk
+
+Form edit sama dengan form tambah. Bedanya:
+
+- Judul **Edit produk**, tombol **Simpan perubahan**.
+- **Stok hanya bisa dilihat.** Ubah stok lewat **Atur stok**.
+- **Batal** saat ada perubahan memunculkan konfirmasi **Buang perubahan?**
+- Setelah tersimpan, admin kembali ke daftar produk dan muncul notifikasi.
 
 ## Stok
 
-Stok dicatat per kombinasi. Setiap perubahan masuk **Riwayat stok** (waktu, variasi, +/−, stok akhir, alasan, oleh siapa).
+Stok dicatat per kombinasi. Semua perubahan masuk **Riwayat stok**: waktu, variasi, jumlah +/−, stok akhir, alasan, dan pelaku.
 
 | Cara | Kapan | Tercatat sebagai |
 |---|---|---|
 | **Stok awal** | Saat tambah produk | Admin · Stok awal |
-| **Atur stok** | Detail produk → Atur stok: Tambah / Kurangi, jumlah, alasan (wajib), catatan | Admin · Restock / Retur / Rusak / Koreksi |
+| **Atur stok** | Detail produk → Atur stok. Pilih Tambah / Kurangi, isi jumlah dan alasan (catatan opsional) | Admin · Restock / Retur / Rusak / Koreksi |
 | **Checkout** | Pembeli checkout, stok langsung dipesan | Sistem · Pesanan #… |
-| **Batal** | Tidak dibayar sampai batas waktu, atau dibatalkan admin | Sistem · stok kembali |
+| **Batal** | Pesanan tidak dibayar tepat waktu atau dibatalkan admin | Sistem · stok kembali |
 
-Saat **Edit produk**, stok hanya tampil (tidak bisa diubah). Mengubah stok wajib lewat **Atur stok** supaya selalu ada riwayatnya.
+### Warna stok
 
-### Label stok di daftar
+Berlaku di daftar dan Detail produk.
 
-| Label | Kondisi |
+| Warna angka | Arti |
 |---|---|
-| Normal (hitam) | Stok > 5 |
-| **Menipis** (oranye) | Stok 1–5 (aturan tetap sistem) |
-| **Habis** (merah) | Stok 0. Produk tetap aktif, tapi tidak bisa dibeli |
-
-Aturan yang sama dipakai per variasi di Detail produk.
+| Hitam | Stok 5 atau lebih |
+| Merah | Stok 0–4. Jika 0, produk tetap aktif tapi tidak bisa dibeli |
 
 ## User Interface
 
+### Daftar
+
 <StateGrid>
-  <StateCard name="Daftar produk" when="mcb-admin-toko · Produk" img="/screens/admin-produk.png" />
-  <StateCard name="Detail produk" when="mcb-admin-toko · Produk" img="/screens/admin-produk-detail.png" />
-  <StateCard name="Atur stok (modal)" when="mcb-admin-toko · Produk" img="/screens/admin-produk-atur-stok.png" />
-  <StateCard name="Tambah produk" when="mcb-admin-toko · Produk" img="/screens/admin-produk-form.png" />
-  <StateCard name="Edit produk" when="mcb-admin-toko · Produk" img="/screens/admin-produk-edit.png" />
-  <StateCard name="Form tanpa variasi" when="mcb-admin-toko · Produk" img="/screens/admin-produk-form-tanpa-variasi.png" />
+  <StateCard name="Daftar produk" when="Halaman dibuka" img="/screens/admin-produk.png" />
+  <StateCard name="Daftar kosong" when="Belum ada produk" img="/screens/admin-produk-kosong.png" />
+  <StateCard name="Tidak ada hasil" when="Pencarian tidak ketemu" img="/screens/admin-produk-tidak-ada-hasil.png" />
+  <StateCard name="Hapus" when="Klik Hapus" img="/screens/admin-produk-hapus.png" />
+  <StateCard name="Hapus ditolak" when="Produk masih ada di pesanan aktif" img="/screens/admin-produk-hapus-ditolak.png" />
+</StateGrid>
+
+### Tambah produk
+
+<StateGrid>
+  <StateCard name="Form kosong" when="Klik + Tambah produk, tanpa variasi" img="/screens/admin-produk-form-kosong.png" />
+  <StateCard name="Form terisi" when="Dua jenis variasi" img="/screens/admin-produk-form.png" />
+  <StateCard name="Satu variasi" when="Satu jenis variasi" img="/screens/admin-produk-form-satu-variasi.png" />
+  <StateCard name="Pilih jenis & warna" when="Dropdown jenis dan pilihan warna" img="/screens/admin-produk-variasi.png" />
+  <StateCard name="Error" when="Simpan dengan isian wajib kosong" img="/screens/admin-produk-error.png" />
+</StateGrid>
+
+### Edit produk
+
+<StateGrid>
+  <StateCard name="Edit produk" when="Klik Edit" img="/screens/admin-produk-edit.png" />
+  <StateCard name="Error" when="Simpan dengan isian wajib kosong" img="/screens/admin-produk-edit-error.png" />
+  <StateCard name="Buang perubahan" when="Klik Batal saat ada perubahan" img="/screens/admin-produk-edit-batal.png" />
+  <StateCard name="Tersimpan" when="Simpan berhasil" img="/screens/admin-produk-edit-tersimpan.png" />
+</StateGrid>
+
+### Detail & atur stok
+
+<StateGrid>
+  <StateCard name="Detail produk" when="Klik nama produk / Detail" img="/screens/admin-produk-detail.png" />
+  <StateCard name="Tambah stok" when="Klik Atur stok" img="/screens/admin-produk-atur-stok.png" />
+  <StateCard name="Kurangi stok" when="Klik tab Kurangi" img="/screens/admin-produk-atur-stok-kurangi.png" />
+  <StateCard name="Jumlah kosong" when="Simpan tanpa jumlah" img="/screens/admin-produk-atur-stok-error-kosong.png" />
+  <StateCard name="Melebihi stok" when="Kurangi lebih dari stok" img="/screens/admin-produk-atur-stok-error-lebih.png" />
 </StateGrid>
 
 ## Activity diagram
 
 <DrawioViewer src="/diagram/produk-admin.drawio" />
 
-## State
-
-<StateGrid>
-  <StateCard name="Daftar" when="Halaman dibuka" img="/screens/admin-produk.png" />
-  <StateCard name="Daftar kosong" when="Belum ada produk" img="/screens/admin-produk-kosong.png" />
-  <StateCard name="Detail" when="Klik nama produk / Detail" img="/screens/admin-produk-detail.png" />
-  <StateCard name="Atur stok" when="Klik Atur stok di Detail" img="/screens/admin-produk-atur-stok.png" />
-  <StateCard name="Tambah produk" when="Klik + Tambah produk" img="/screens/admin-produk-form.png" />
-  <StateCard name="Form tanpa variasi" when="Produk satu harga" img="/screens/admin-produk-form-tanpa-variasi.png" />
-  <StateCard name="Pilih jenis & warna" when="Dropdown jenis dan popover warna" img="/screens/admin-produk-variasi.png" />
-  <StateCard name="Edit produk" when="Klik Edit, stok hanya tampil" img="/screens/admin-produk-edit.png" />
-  <StateCard name="Error validasi" when="Simpan dengan isian salah / kosong" img="/screens/admin-produk-error.png" />
-  <StateCard name="Hapus" when="Klik Hapus" img="/screens/admin-produk-hapus.png" />
-  <StateCard name="Hapus ditolak" when="Produk masih di pesanan aktif" img="/screens/admin-produk-hapus-ditolak.png" />
-</StateGrid>
-
 ## Halaman & redirect
 
-| Kondisi | Hasil |
+| Aksi | Hasil |
 |---|---|
-| Klik nama produk / Detail | Ke Detail produk |
-| Klik + Tambah produk | Ke Tambah produk |
-| Klik Edit | Ke Edit produk |
-| Simpan produk / Batal | Kembali ke Daftar produk |
-| Klik Hapus | Modal konfirmasi, atau modal ditolak jika ada pesanan aktif |
-| Klik Atur stok → Simpan stok | Modal tertutup, stok dan riwayat diperbarui |
+| Klik nama produk / Detail | Buka Detail produk |
+| Klik + Tambah produk | Buka Tambah produk |
+| Klik Edit | Buka Edit produk |
+| Simpan produk (tambah) | Kembali ke daftar |
+| Simpan perubahan (edit) | Kembali ke daftar + notifikasi **Perubahan produk disimpan.** |
+| Batal tanpa perubahan | Kembali ke daftar |
+| Batal di Edit saat ada perubahan | Konfirmasi: **Lanjut edit** atau **Buang perubahan** |
+| Klik Hapus | Konfirmasi hapus, atau ditolak jika ada pesanan aktif |
+| Simpan stok | Modal tertutup, stok dan riwayat diperbarui |
 
 ## Edge case
 
 | Kasus | Penanganan |
 |---|---|
-| Isian wajib kosong (mis. berat) | Field merah + pesan di bawahnya, ringkasan error di atas form |
-| Foto lebih dari 2 MB / format lain | Foto ditolak: "Maks 2 MB, format JPG / PNG / WebP" |
-| Foto lebih kecil dari 500×500 px | Foto ditolak: "Minimal 500×500 px" |
-| SKU sama dengan produk lain | Pesan di bawah field: "SKU sudah dipakai" |
-| Lebih dari 50 kombinasi | Tidak bisa tambah pilihan lagi, tampil pesan batas |
-| Hapus jenis variasi | Konfirmasi dulu, harga dan stok kombinasinya ikut terhapus |
+| Isian wajib kosong | Ringkasan error di atas form, field merah + pesan di bawahnya |
+| Foto lebih dari 2 MB / format lain | Ditolak: "Maks 2 MB, format JPG / PNG / WebP" |
+| Foto kurang dari 500×500 px | Ditolak: "Minimal 500×500 px" |
+| SKU sudah dipakai produk lain | Pesan di bawah field: "SKU sudah dipakai" |
+| Sudah 50 kombinasi | Tidak bisa tambah pilihan, tampil pesan batas |
+| Hapus jenis variasi | Minta konfirmasi, harga dan stok kombinasinya ikut terhapus |
 | Kombinasi nonaktif | Tidak tampil dan tidak bisa dibeli |
-| Semua kombinasi stok 0 | Produk tampil "Stok habis" di toko |
-| Kurangi stok melebihi stok sekarang | Ditolak, stok tidak boleh minus |
+| Pencarian tidak ketemu | "Tidak ada hasil", "Coba kata kunci lain.", tombol Hapus pencarian |
+| Semua kombinasi stok 0 | Di toko tampil "Stok habis" |
+| Kurangi melebihi stok | Ditolak, stok tidak boleh minus |
 | Atur stok tanpa alasan | Tombol Simpan stok nonaktif |
-| Hapus produk yang ada di pesanan belum selesai | Ditolak, ditawarkan Nonaktifkan produk |
-| Dua pembeli checkout stok terakhir bersamaan | Yang pertama dapat, yang kedua ditolak (stok dicek di server) |
+| Hapus produk di pesanan belum selesai | Ditolak, ditawarkan **Nonaktifkan produk** |
+| Dua pembeli rebutan stok terakhir | Yang pertama dapat, yang kedua ditolak (dicek di server) |
 
-## Keputusan terbuka
-
-- [ ] Isian mana saja yang wajib, dan batasnya: panjang nama, panjang deskripsi, harga minimal, rentang berat
-- [ ] Kategori boleh dikosongkan (jadi *Tanpa kategori*) atau wajib dipilih?

@@ -41,7 +41,8 @@ Contoh: member punya Paket Tahunan. Ia boleh ganti ke Paket Bulanan, sisa masa a
 Halaman 2 kolom, sama dengan form Kelas dan Artikel:
 
 - **Kiri:** card **Informasi paket**, lalu card **Akses kelas**.
-- **Kanan:** card **Status** berisi switch Tampilkan di halaman Langganan dan tombol Batal / Simpan.
+- **Kanan:** card **Status** berisi switch Tampilkan di halaman Langganan.
+- **Bawah:** tombol **Batal** dan **Simpan**, rata kanan, di bawah kedua kolom.
 
 | Isian | Wajib | Aturan |
 |---|---|---|

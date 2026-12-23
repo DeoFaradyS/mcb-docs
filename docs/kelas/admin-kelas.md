@@ -42,7 +42,8 @@ Grup Kelas sekarang: **Kelas, Kategori**. Menu *Video* dihapus (video diunggah l
 Halaman 2 kolom, sama dengan form Artikel. Tiap bagian berupa [card dengan header](/pengenalan/design-system#card-form):
 
 - **Kiri:** card **Informasi kelas** (Judul, lalu Kategori + Mentor sebaris, lalu Deskripsi), lalu card **Materi**.
-- **Kanan:** card **Thumbnail**, lalu card **Status** berisi switch **Tampilkan di katalog Kelas** dan tombol Batal / Simpan.
+- **Kanan:** card **Thumbnail**, lalu card **Status** berisi switch **Tampilkan di katalog Kelas**.
+- **Bawah:** tombol **Batal** dan **Simpan**, rata kanan, di bawah kedua kolom.
 
 | Isian | Wajib | Aturan |
 |---|---|---|

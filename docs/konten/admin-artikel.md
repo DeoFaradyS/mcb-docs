@@ -29,7 +29,7 @@ Tampilan di customer: [Artikel](/konten/artikel).
 
 Tambah dan edit di halaman form (bukan modal). Isian wajib ditandai bintang merah **\***.
 
-Layout ikut pola CMS (WordPress, Shopify), tiap bagian berupa [card dengan header](/pengenalan/design-system#card-form). Kolom kiri lebar: card **Informasi artikel** berisi Judul, Kategori + Author (satu baris), dan Konten. Kolom kanan sempit: card **Gambar sampul**, lalu card **Status** berisi pilihan status dan tombol Batal / Simpan (karena label tombol ikut status).
+Layout ikut pola CMS (WordPress, Shopify), tiap bagian berupa [card dengan header](/pengenalan/design-system#card-form). Kolom kiri lebar: card **Informasi artikel** berisi Judul, Kategori + Author (satu baris), dan Konten. Kolom kanan sempit: card **Gambar sampul**, lalu card **Status** berisi pilihan status. Tombol **Batal** dan simpan ada di bawah kedua kolom, rata kanan.
 
 | Isian | Wajib? | Aturan |
 |---|---|---|

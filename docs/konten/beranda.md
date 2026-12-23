@@ -21,7 +21,7 @@ Urut dari atas.
 | Navbar | Guest: tombol Masuk. Member: avatar dan keranjang. Sticky, lihat [Navbar saat scroll](#navbar-saat-scroll) | Akun |
 | Banner | Slide gambar dengan titik penanda jumlah slide. Ganti slide: klik panah ‹ › (desktop & tablet), geser jari (tablet & mobile), atau klik titik. Geser otomatis tiap 5 detik | [Admin › Banner](/konten/admin-banner) |
 | Produk | 4 produk terbaru + tombol Lihat semua produk | Produk aktif |
-| Kelas | Filter Semua / Gratis / Basic / Pro / Elite, 4 kelas terbaru + tombol Lihat semua kelas | Kelas |
+| Kelas | Filter Semua / Gratis / Basic / Pro / Elite, 4 kelas terbaru + tombol Lihat semua kelas. Kartu sama dengan menu Kelas: nama kelas, kategori · mentor, jumlah materi. Badge Basic / Pro / Elite menandai paket minimum. Kelas gratis tanpa badge | Kelas |
 | Pilih paket | Basic, Pro, Elite: harga per bulan dan benefit. Pro diberi label populer | Paket langganan |
 | Pertanyaan | 5 pertanyaan. Klik untuk buka, satu terbuka sekaligus | Kode |
 | Artikel terbaru | 3 artikel terbaru + tombol Lihat semua artikel | Artikel |

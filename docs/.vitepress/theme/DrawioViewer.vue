@@ -26,7 +26,7 @@ onMounted(async () => {
     const div = document.createElement('div')
     div.className = 'mxgraph'
     div.setAttribute('data-mxgraph', JSON.stringify({
-      xml, toolbar: 'zoom lightbox', nav: true, resize: true, 'auto-fit': true, lightbox: true, highlight: '#EAB308'
+      xml, toolbar: 'pages zoom lightbox', nav: true, resize: true, 'auto-fit': true, lightbox: true, highlight: '#EAB308'
     }))
     box.value?.appendChild(div)
     await loadViewer()
