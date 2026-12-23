@@ -60,7 +60,7 @@ export default defineConfig({
         p('Paket & langganan', '/langganan/paket', 'ready')
       ] },
       { text: 'Toko', items: [
-        p('Produk', '/toko/produk', 'design'),
+        p('Produk', '/toko/produk', 'ready'),
         p('Keranjang', '/toko/keranjang', 'design'),
         p('Checkout', '/toko/checkout', 'design'),
         p('Pesanan', '/toko/pesanan', 'design')
@@ -85,7 +85,7 @@ export default defineConfig({
         p('Member', '/langganan/admin-member', 'ready')
       ] },
       { text: 'Toko', items: [
-        p('Produk', '/toko/admin-produk', 'design'),
+        p('Produk', '/toko/admin-produk', 'ready'),
         p('Pesanan', '/toko/admin-pesanan', 'design'),
         p('Kategori', '/toko/admin-kategori-produk', 'ready'),
         p('Pengaturan toko', '/toko/admin-pengaturan-toko', 'ready')
