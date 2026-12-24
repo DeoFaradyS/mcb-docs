@@ -8,7 +8,7 @@
 
 | Jenis | Cara dapat | Berlaku untuk | Potongan |
 |---|---|---|---|
-| **Kode diskon** | Pembeli mengetik kode di [Keranjang](/toko/keranjang#voucher), [Checkout](/toko/checkout), atau bayar paket | Produk toko **atau** Paket langganan | Nominal atau Persentase |
+| **Kode diskon** | Pembeli mengetik kode di [Checkout](/toko/checkout#voucher) atau bayar paket | Produk toko **atau** Paket langganan | Nominal atau Persentase |
 | **Voucher hadiah** | Otomatis masuk ke [Voucher saya](/promo/voucher-saya) setelah pesanan produk pemicu **Selesai** | Paket langganan | Gratis paket |
 
 ## Aturan

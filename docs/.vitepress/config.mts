@@ -61,8 +61,8 @@ export default defineConfig({
       ] },
       { text: 'Toko', items: [
         p('Produk', '/toko/produk', 'ready'),
-        p('Keranjang', '/toko/keranjang', 'design'),
-        p('Checkout', '/toko/checkout', 'design'),
+        p('Keranjang', '/toko/keranjang', 'ready'),
+        p('Checkout', '/toko/checkout', 'ready'),
         p('Pesanan', '/toko/pesanan', 'design')
       ] },
       { text: 'Promo', items: [

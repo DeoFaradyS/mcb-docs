@@ -2,6 +2,17 @@
 
 <p class="lead">Catatan setiap ada update di dokumentasi. Terbaru di atas.</p>
 
+## 24 Desember 2026
+
+<div class="upd">
+
+- **[Keranjang](/toko/keranjang)** <Badge type="tip" text="Ready to dev" />  
+  Status jadi **Ready to dev**. State 1.4 Tidak ada yang dicentang, 1.5 Produk dihapus (toast Urungkan), dan 1.6 Toko libur ditambahkan. Variasi produk tampil di semua baris. Aturan hapus, ringkasan, dan toko libur diperjelas. Activity diagram dan gambar diperbarui.
+- **[Checkout](/toko/checkout)** <Badge type="tip" text="Ready to dev" />  
+  Status jadi **Ready to dev**. Aturan voucher diperjelas: 1 kode per transaksi, dipotong sekali, beda semua produk dan produk tertentu. Form alamat memakai dropdown Provinsi, Kota / kabupaten, Kecamatan. State 2.5 Pilih provinsi, 2.6 Voucher produk tertentu, 2.7 Kode ditolak, 2.8 Ubah alamat, dan 2.9 Hapus alamat ditambahkan, juga tabel pesan error. Alamat hanya diatur di Checkout, tidak di Profil. Activity diagram dan gambar diperbarui.
+
+</div>
+
 ## 22 Desember 2026
 
 <div class="upd">

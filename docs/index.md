@@ -24,7 +24,7 @@ Fitur dikelompokkan per urusan bisnis. Desain dan dokumentasi mengikuti pembagia
 | **Kelas** | [Katalog kelas](/kelas/katalog), [detail kelas](/kelas/detail-modul), [riwayat kelas](/kelas/riwayat-kelas) | [Kelas](/kelas/admin-kelas), kategori kelas, author, video |
 | **Langganan** | [Paket, bayar, ganti / berhenti](/langganan/paket) | [Paket](/langganan/admin-paket), [transaksi](/langganan/admin-transaksi), [member](/langganan/admin-member) |
 | **Toko** | [Produk](/toko/produk), [keranjang](/toko/keranjang), [checkout](/toko/checkout), [pesanan](/toko/pesanan) | [Produk](/toko/admin-produk), [pesanan](/toko/admin-pesanan), [kategori produk](/toko/admin-kategori-produk), [pengaturan toko](/toko/admin-pengaturan-toko) |
-| **Promo** | [Voucher & kode](/promo/voucher-saya), pasang voucher di keranjang / checkout / bayar paket | [Voucher](/promo/admin-voucher) |
+| **Promo** | [Voucher & kode](/promo/voucher-saya), pasang voucher di checkout / bayar paket | [Voucher](/promo/admin-voucher) |
 
 ::: info Kenapa Promo modul sendiri
 Voucher dipakai oleh Toko (produk) dan Langganan (paket). Aturannya diatur dari satu tempat supaya tidak dobel.
