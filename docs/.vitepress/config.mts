@@ -63,7 +63,7 @@ export default defineConfig({
         p('Produk', '/toko/produk', 'ready'),
         p('Keranjang', '/toko/keranjang', 'ready'),
         p('Checkout', '/toko/checkout', 'ready'),
-        p('Pesanan', '/toko/pesanan', 'design')
+        p('Pesanan', '/toko/pesanan', 'ready')
       ] },
       { text: 'Promo', items: [
         p('Voucher & kode', '/promo/voucher-saya', 'design')
@@ -86,7 +86,7 @@ export default defineConfig({
       ] },
       { text: 'Toko', items: [
         p('Produk', '/toko/admin-produk', 'ready'),
-        p('Pesanan', '/toko/admin-pesanan', 'design'),
+        p('Pesanan', '/toko/admin-pesanan', 'ready'),
         p('Kategori', '/toko/admin-kategori-produk', 'ready'),
         p('Pengaturan toko', '/toko/admin-pengaturan-toko', 'ready')
       ] },

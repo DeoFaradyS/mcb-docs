@@ -23,11 +23,13 @@
 | **Nama** | Wajib, maks 120 karakter |
 | **Kategori** | Wajib, pilih satu dari halaman [Kategori](/toko/admin-kategori-produk) |
 | **Deskripsi** | Opsional, maks 2.000 karakter |
-| **Berat** | Wajib, 1–30.000 gram, untuk hitung ongkir RajaOngkir |
-| **Ukuran paket (P×L×T)** | Opsional |
+| **Berat** | Wajib, 1–30.000 gram, untuk 1 barang setelah dikemas |
+| **Ukuran paket** | Wajib: Panjang, Lebar, Tinggi dalam cm, untuk 1 barang setelah dikemas |
 | **Tampilkan di toko** | Mati = produk disembunyikan dari toko |
 | **Harga, stok awal** | Wajib. Harga minimal Rp100. Diisi per kombinasi variasi, tanpa variasi diisi langsung di produk |
 | **SKU** | Opsional |
+
+Berat dipakai untuk hitung ongkir. Berat dan ukuran paket dikirim ke Komerce saat [Buat resi](/toko/admin-pesanan#atur-pengiriman), jadi keduanya wajib.
 
 Sistem mengisi otomatis: URL produk (dari nama) dan kondisi produk (selalu **Baru**).
 
@@ -139,7 +141,7 @@ Berlaku di daftar dan Detail produk.
 
 | Kasus | Penanganan |
 |---|---|
-| Isian wajib kosong | Ringkasan error di atas form, field merah + pesan di bawahnya |
+| Isian wajib kosong | Ringkasan error di atas form, field merah + pesan di bawahnya, mis. "Ukuran paket wajib diisi" |
 | Foto lebih dari 2 MB / format lain | Ditolak: "Maks 2 MB, format JPG / PNG / WebP" |
 | Foto kurang dari 500×500 px | Ditolak: "Minimal 500×500 px" |
 | SKU sudah dipakai produk lain | Pesan di bawah field: "SKU sudah dipakai" |

@@ -33,8 +33,8 @@ Satu folder per modul: konten/, akun/, kelas/, langganan/, toko/, promo/. Halama
 - [Keranjang](/mcb-docs/toko/keranjang)
 - [Checkout](/mcb-docs/toko/checkout): alamat, kurir, pembayaran Midtrans, kode promo; total dari server
 - [Pesanan](/mcb-docs/toko/pesanan): riwayat, detail, tracking, ulasan
-- [Produk (admin)](/mcb-docs/toko/admin-produk): USULAN. Variasi maks 2 jenis, kombinasi maks 50, berat wajib untuk ongkir
-- [Pesanan (admin)](/mcb-docs/toko/admin-pesanan): USULAN. Alur Shopee: Perlu dikemas → Atur pengiriman → resi otomatis → label A6 → Dikirim/Selesai via webhook
+- [Produk (admin)](/mcb-docs/toko/admin-produk): USULAN. Variasi maks 2 jenis, kombinasi maks 50, berat dan ukuran paket wajib
+- [Pesanan (admin)](/mcb-docs/toko/admin-pesanan): siap dikoding. Perlu dikemas → Atur pengiriman (dijemput kurir) → resi otomatis dari Komerce → cetak label → Dikirim → Selesai saat pembeli konfirmasi atau 3 hari setelah paket sampai
 - [Kategori produk (admin)](/mcb-docs/toko/admin-kategori-produk): DRAFT
 - [Pengaturan toko (admin)](/mcb-docs/toko/admin-pengaturan-toko): DRAFT. Info toko, alamat asal kirim, kurir aktif, batas waktu bayar
 

@@ -6,6 +6,14 @@
 
 <div class="upd">
 
+- **[Pesanan (admin)](/toko/admin-pesanan)** <Badge type="tip" text="Ready to dev" />  
+  Status jadi **Ready to dev**. Halaman ditulis ulang: daftar dengan filter kurir dan tanggal, detail per status, alasan batal, dan integrasi RajaOngkir (Komerce). State dinomori ulang 1.1–7.3. Pengiriman hanya dijemput kurir, Antar ke agen dihapus. Catatan pembeli, riwayat pesanan, dan Tandai paket sampai dihapus. Activity diagram dan gambar diperbarui.
+- **[Pesanan](/toko/pesanan)** <Badge type="warning" text="Ubah" />  
+  Batalkan pesanan harus memilih alasan (2.2–2.4). State batal dipecah jadi Tidak dibayar, Dibatalkan pembeli, Dibatalkan toko (2.5–2.7). State 4.2 Masuk estimasi tiba dan 4.3 Lewat estimasi tiba ditambahkan: tombol Pesanan diterima muncul mulai hari pertama estimasi tiba, walau kurir belum menandai paket sampai. Paket sampai jadi 4.4, Pesanan diterima jadi 4.5.
+- **[Produk (admin)](/toko/admin-produk)** <Badge type="warning" text="Ubah" />  
+  Ukuran paket jadi **wajib**, karena dibutuhkan Komerce untuk membuat resi. Gambar diperbarui, juga di [Kategori](/toko/admin-kategori-produk) dan [Pengaturan toko](/toko/admin-pengaturan-toko).
+- **[Pesanan](/toko/pesanan)** <Badge type="tip" text="Ready to dev" />  
+  Status jadi **Ready to dev**, kecuali state 5.2 Selesai, dapat voucher yang menunggu pembahasan Voucher. Tab dan kartu Dibatalkan ditambahkan, total di daftar sama dengan detail, baris Diskon voucher tampil di rincian. Kartu Belum bayar menampilkan batas bayar, tombol Pesanan diterima baru muncul setelah paket sampai, Beli lagi jadi tombol biasa, dan daftar dimuat per 10 pesanan. Langkah status jadi Dipesan, Dibayar, Dikirim, Diterima. State dipecah per status: Belum bayar, Dikemas, Dikirim, Selesai, dan Beri ulasan. Aturan setelah popup Midtrans dan activity diagram ditambahkan. Pembatalan dan refund setelah dibayar masuk setelah MVP.
 - **[Keranjang](/toko/keranjang)** <Badge type="tip" text="Ready to dev" />  
   Status jadi **Ready to dev**. State 1.4 Tidak ada yang dicentang, 1.5 Produk dihapus (toast Urungkan), dan 1.6 Toko libur ditambahkan. Variasi produk tampil di semua baris. Aturan hapus, ringkasan, dan toko libur diperjelas. Activity diagram dan gambar diperbarui.
 - **[Checkout](/toko/checkout)** <Badge type="tip" text="Ready to dev" />  

@@ -106,7 +106,7 @@ Pesanan yang sudah dibuat tidak berubah, karena alamatnya disimpan di pesanan.
 
 ## Kurir
 
-Hanya kurir yang dicentang admin di [Pengaturan toko](/toko/admin-pengaturan-toko). Layanan dan ongkir dari RajaOngkir / Komerce, sesuai alamat dan berat.
+Hanya kurir yang dicentang admin di [Pengaturan toko](/toko/admin-pengaturan-toko). Layanan dan ongkir dari RajaOngkir / Komerce, sesuai alamat dan berat. Lama kirim (`etd`) ikut disimpan di pesanan untuk [Estimasi tiba](/toko/pesanan#detail-pesanan).
 
 ## Pembayaran
 

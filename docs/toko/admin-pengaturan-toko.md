@@ -48,7 +48,7 @@ Tidak diatur admin, nilainya diset dev:
 | **Batas kemas** | 2 hari sejak dibayar, dipakai untuk label di [Pesanan](/toko/admin-pesanan) |
 | **Stok menipis** | ≤ 5, dipakai untuk label di [Produk](/toko/admin-produk) |
 
-Pilihan *dijemput kurir* atau *antar ke agen* muncul di modal Atur pengiriman pada [Pesanan](/toko/admin-pesanan), sesuai yang tersedia dari Komerce.
+Paket selalu **dijemput kurir** ke alamat pengirim. Jadwalnya diatur di [Pesanan](/toko/admin-pesanan#atur-pengiriman).
 
 ## User Interface
 
@@ -88,4 +88,4 @@ Pilihan *dijemput kurir* atau *antar ke agen* muncul di modal Atur pengiriman pa
 ## Keputusan terbuka
 
 - [ ] Dev cek ulang daftar kurir di akun Komerce (bisa bertambah). GoSend tidak dimasukkan karena hanya layanan Instant.
-- [ ] Cek API Komerce: apakah pickup / antar ke agen tersedia per kurir & area.
+- [ ] Dev cek apakah semua kurir di atas bisa menjemput ke alamat toko.
